@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Mirrored from DMSE 1.7/Defs/Missile/DMSE_MissileParts_BallisticGenerations.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand.
+       Loaded only when DMSE is not active (see LoadFolders.xml).
+       由 DMSE 的 .source/Tools/sync_early_standalone.py 自 1.7/Defs/Missile/DMSE_MissileParts_BallisticGenerations.xml 複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+
+  <!-- 阿馬托炸藥：二戰式 850 公斤填充物，簡單、穩定、爆破效果好，工業材料即可便宜量產。 -->
+  <Fortified.MissilePartDef>
+    <defName>DMSE_LegacyBallistic_Warhead_Amatol</defName>
+    <label>Amatol warhead</label>
+    <designWord>Amatol</designWord>
+    <description>A large, simple warhead of amatol explosive, stable and cheap enough to make from industrial materials. It leaves a big hole and nothing more.</description>
+    <category>Warhead</category>
+    <compatibleBodies>
+      <li>DMSE_MissileBody_LegacyBallistic</li>
+    </compatibleBodies>
+    <explosionRadiusOffset>1</explosionRadiusOffset>
+    <damageAmountOffset>100</damageAmountOffset>
+    <damageDefOverride>Bomb</damageDefOverride>
+    <costList>
+      <Steel>20</Steel>
+      <Chemfuel>30</Chemfuel>
+    </costList>
+    <researchPrerequisites>
+      <li>DMSE_LoiteringMunitions</li>
+    </researchPrerequisites>
+  </Fortified.MissilePartDef>
+
+  <!-- 特里亞倫炸藥：阿馬托供應不足時的替代品，加入燃燒成分，落點周圍會起火；略貴，但沒有更準。 -->
+  <Fortified.MissilePartDef>
+    <defName>DMSE_LegacyBallistic_Warhead_Trialen</defName>
+    <label>Trialen warhead</label>
+    <designWord>Trialen</designWord>
+    <description>A warhead of trialen explosive with an incendiary component, so the impact starts fires around the crater. Slightly more expensive than amatol.</description>
+    <category>Warhead</category>
+    <compatibleBodies>
+      <li>DMSE_MissileBody_LegacyBallistic</li>
+    </compatibleBodies>
+    <explosionRadiusOffset>1.5</explosionRadiusOffset>
+    <damageAmountOffset>130</damageAmountOffset>
+    <damageDefOverride>Bomb</damageDefOverride>
+    <warheadEffect Class="Fortified.WarheadEffect_Incendiary" />
+    <costList>
+      <Steel>25</Steel>
+      <Chemfuel>45</Chemfuel>
+    </costList>
+    <researchPrerequisites>
+      <li>DMSE_LoiteringMunitions</li>
+    </researchPrerequisites>
+  </Fortified.MissilePartDef>
+
+</Defs>

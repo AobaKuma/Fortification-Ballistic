@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Mirrored from DMSE 1.7/Defs/ThingDefs_Buildings/DMSE_BallisticSilo.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand.
+       Loaded only when DMSE is not active (see LoadFolders.xml).
+       由 DMSE 的 .source/Tools/sync_early_standalone.py 自 1.7/Defs/ThingDefs_Buildings/DMSE_BallisticSilo.xml 複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+
+  <!-- ==================== 彈道導彈 世界旅行物件 ==================== -->
+  <WorldObjectDef>
+    <defName>DMSE_WorldObject_BallisticMissile</defName>
+    <label>ballistic missile</label>
+    <description>A ballistic missile following a lofted trajectory.</description>
+    <worldObjectClass>Fortified.WorldObject_OutgoingMissile</worldObjectClass>
+    <texture>UI/DMSE/TravelingMissile</texture>
+    <rotateGraphicWhenTraveling>true</rotateGraphicWhenTraveling>
+    <useDynamicDrawer>true</useDynamicDrawer>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>UI/DMSE/TravelingMissile_Expanding</expandingIconTexture>
+    <expandingIconPriority>100</expandingIconPriority>
+    <expandMore>true</expandMore>
+    <fullyExpandedInSpace>true</fullyExpandedInSpace>
+    <validLaunchTarget>false</validLaunchTarget>
+  </WorldObjectDef>
+
+</Defs>

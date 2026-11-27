@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Mirrored from DMSE 1.7/Defs/ThingDefs_Items/DMSE_Manufactured.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand.
+       Loaded only when DMSE is not active (see LoadFolders.xml).
+       由 DMSE 的 .source/Tools/sync_early_standalone.py 自 1.7/Defs/ThingDefs_Items/DMSE_Manufactured.xml 複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+
+  <ThingDef ParentName="ResourceBase" Name="DMSE_ResourceBase" Abstract="true">
+    <tradeability>Sellable</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <tradeTags>
+      <li>ExoticMisc</li>
+    </tradeTags>
+    <thingSetMakerTags>
+      <li>RewardStandardCore</li>
+    </thingSetMakerTags>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <thingSetMakerTags inherit="false" />
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+  </ThingDef>
+
+</Defs>

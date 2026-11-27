@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Mirrored from DMSE by .source/Tools/sync_early_standalone.py. Do not edit by hand. -->
+  <DMSE_Building_BallisticRack.label>塔式發射架</DMSE_Building_BallisticRack.label>
+  <DMSE_Building_BallisticRack.description>一座以桁架撐起彈道導彈的開放式發射塔，造價便宜但沒有導焰槽，因此發射時會點燃附近的可燃物。\n\n導彈直接在發射塔上裝配。\n\n無法建造在重力船上。</DMSE_Building_BallisticRack.description>
+  <!-- EN: small field frame -->
+  <DMSE_FieldStructure_SmallFrame.label>野戰構架（小型）</DMSE_FieldStructure_SmallFrame.label>
+  <!-- EN: A decorative frame for field structures. -->
+  <DMSE_FieldStructure_SmallFrame.description>用於野戰結構的裝飾框架。</DMSE_FieldStructure_SmallFrame.description>
+  <!-- EN: medium field frame -->
+  <DMSE_FieldStructure_MediumFrame.label>野戰構架（中型）</DMSE_FieldStructure_MediumFrame.label>
+  <!-- EN: A decorative frame for field structures. -->
+  <DMSE_FieldStructure_MediumFrame.description>用於野戰結構的裝飾框架。</DMSE_FieldStructure_MediumFrame.description>
+  <!-- EN: airburst fragmentation submunition -->
+  <DMSE_Bullet_AirburstFrag.label>空爆破片子彈藥</DMSE_Bullet_AirburstFrag.label>
+  <DMSE_Incoming_AdvancedBallisticMissile.label>先進彈道導彈（來襲）</DMSE_Incoming_AdvancedBallisticMissile.label>
+  <DMSE_Incoming_Loiter.label>遊蕩彈藥（來襲）</DMSE_Incoming_Loiter.label>
+  <DMSE_Building_LoiteringLauncher.label>軌道發射架</DMSE_Building_LoiteringLauncher.label>
+  <DMSE_Building_LoiteringLauncher.description>一條簡易傾斜發射軌，不需要電力但本身也並不堅固。\n\n打擊用巡飛彈能夠超視距攻擊本地圖以外的目標；攔截用巡飛彈則由火控網自動發射。</DMSE_Building_LoiteringLauncher.description>
+  <DMSE_Launch_Loiter.label>遊蕩彈藥（升空）</DMSE_Launch_Loiter.label>
+  <DMSE_Launch_LegacyInterceptor.label>老式攔截巡飛彈（升空）</DMSE_Launch_LegacyInterceptor.label>
+  <DMSE_Launch_AdvancedBallistic.label>先進彈道導彈（升空）</DMSE_Launch_AdvancedBallistic.label>
+  <DMSE_LoiteringRack.label>遊蕩彈藥儲存架</DMSE_LoiteringRack.label>
+  <DMSE_LoiteringRack.description>一座存放巡飛彈的架子。存放其中的巡飛彈不會劣化。</DMSE_LoiteringRack.description>
+  <DMSE_Incoming_LegacyBallisticMissile.label>老式彈道導彈（來襲）</DMSE_Incoming_LegacyBallisticMissile.label>
+  <DMSE_Launch_LegacyBallistic.label>老式彈道導彈（升空）</DMSE_Launch_LegacyBallistic.label>
+  <DMSE_StrikePlanningTable.label>打擊規劃桌</DMSE_StrikePlanningTable.label>
+  <DMSE_StrikePlanningTable.description>以標圖桌、彈道表與計算尺人工規劃協同導彈打擊。波次規劃完成後必須由殖民者在此以研究工作完成彈道計算。無需電力，但打擊波次數仍受本地圖火控雷達的空閒導引通道限制。</DMSE_StrikePlanningTable.description>
+
+</LanguageData>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Fortification - Ballistic</name>
+	<authors>
+		<li>AobaKuma</li>
+	</authors>
+	<supportedVersions>
+		<li>1.7</li>
+	</supportedVersions>
+	<packageId>Aoba.Fortification.Ballistic</packageId>
+	<modVersion IgnoreIfNoMatchingField="true">0.1</modVersion>
+	<modDependencies>
+		<li>
+			<packageId>AOBA.Framework</packageId>
+			<steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3498575851</steamWorkshopUrl>
+			<displayName>Fortified Features Framework</displayName>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>AOBA.Framework</li>
+	</loadAfter>
+	<description>Early-era missile warfare in rimworld. the acoustic warning mirror, the hand-aimed fire-control radar, the rotary launch rail, the Flak 43 legacy flak gun, the towed heavy mortar, the V1 pulsejet loitering munition and the Rheintochter radio-command interceptor, together with the "early warning and manual fire control" research.</description>
+</ModMetaData>

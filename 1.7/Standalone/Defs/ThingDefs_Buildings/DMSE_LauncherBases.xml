@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Mirrored from DMSE 1.7/Defs/ThingDefs_Buildings/DMSE_LauncherBases.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand.
+       Loaded only when DMSE is not active (see LoadFolders.xml).
+       由 DMSE 的 .source/Tools/sync_early_standalone.py 自 1.7/Defs/ThingDefs_Buildings/DMSE_LauncherBases.xml 複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+
+  <!-- DMSE_TiltLauncherBase：移到 FFF（2026-11-27），這裡只留別名讓既有子 Def 與其他模組的引用不用改。 -->
+  <ThingDef Name="DMSE_TiltLauncherBase" ParentName="FFF_TiltLauncherBase" Abstract="True">
+    <designationCategory>DMSE_BVRCategory</designationCategory>
+  </ThingDef>
+
+  <!-- DMSE_VerticalLauncherBase：移到 FFF（2026-11-27），這裡只留別名讓既有子 Def 與其他模組的引用不用改。 -->
+  <ThingDef Name="DMSE_VerticalLauncherBase" ParentName="FFF_VerticalLauncherBase" Abstract="True">
+    <designationCategory>DMSE_BVRCategory</designationCategory>
+  </ThingDef>
+
+</Defs>

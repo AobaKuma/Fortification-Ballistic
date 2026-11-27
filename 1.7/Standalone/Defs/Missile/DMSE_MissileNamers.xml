@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Mirrored from DMSE 1.7/Defs/Missile/DMSE_MissileNamers.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand.
+       Loaded only when DMSE is not active (see LoadFolders.xml).
+       由 DMSE 的 .source/Tools/sync_early_standalone.py 自 1.7/Defs/Missile/DMSE_MissileNamers.xml 複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+
+  <!-- 老式彈道彈體（V2／A4）：編號 1–20，代表二戰式量產批次。 -->
+  <Fortified.MissileNamerDef>
+    <defName>DMSE_Namer_LegacyBallistic</defName>
+    <designator>V2</designator>
+    <pack>DMSE_NamerPack_LegacyBallistic</pack>
+    <numberMin>1</numberMin>
+    <numberMax>20</numberMax>
+  </Fortified.MissileNamerDef>
+
+</Defs>

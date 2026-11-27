@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Mirrored from DMSE 1.7/Defs/RulePacks/DMSE_Namer_MissileDesign.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand.
+       Loaded only when DMSE is not active (see LoadFolders.xml).
+       由 DMSE 的 .source/Tools/sync_early_standalone.py 自 1.7/Defs/RulePacks/DMSE_Namer_MissileDesign.xml 複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+
+  <!-- LegacyBallistic：老式彈道彈體（V2 級）：沒有精密導引，戰頭就是型號。 -->
+  <RulePackDef>
+    <defName>DMSE_NamerPack_LegacyBallistic</defName>
+    <rulePack>
+      <rulesStrings>        <li>r_name(p=3)->[designator]-[num] [warhead]</li>        <li>r_name(p=2)->[designator]-[num] [warhead] [payload]</li>        <li>r_name(p=1)->[body] [designator]-[num]</li>        <li>r_name(p=1)->[designator]-[num]</li>      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+</Defs>

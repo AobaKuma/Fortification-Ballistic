@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Mirrored from DMSE 1.7/Defs/ThingDefs_Buildings/DMSE_Gen_Decoration.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand.
+       Loaded only when DMSE is not active (see LoadFolders.xml).
+       由 DMSE 的 .source/Tools/sync_early_standalone.py 自 1.7/Defs/ThingDefs_Buildings/DMSE_Gen_Decoration.xml 複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+
+  <ThingDef ParentName="DMSE_BaseDecoration" Name="DMSE_BaseStructuralFrame" Abstract="true">
+    <label>structural frame</label>
+    <description>No description....yet.</description>
+    <rotatable>true</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <castEdgeShadows>true</castEdgeShadows>
+    <staticSunShadowHeight>0.5</staticSunShadowHeight>
+    <fillPercent>0.5</fillPercent>
+    <statBases>
+      <MaxHitPoints>325</MaxHitPoints>
+      <WorkToBuild>40000</WorkToBuild>
+      <Flammability>0</Flammability>
+    </statBases>
+    <size>(1,1)</size>
+    <costList>
+      <Steel>4</Steel>
+    </costList>
+  </ThingDef>
+
+  <!-- ==================== 野戰結構裝飾（雙層貼圖）==================== -->
+  <ThingDef ParentName="DMSE_BaseStructuralFrame">
+    <defName>DMSE_FieldStructure_SmallFrame</defName>
+    <label>small field frame</label>
+    <description>A decorative frame for field structures.</description>
+    <graphicData>
+      <texPath>Things/Building/FieldStructures/smallFrame</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2,2)</drawSize>
+      <drawOffset>(0,-0.01,0)</drawOffset>
+    </graphicData>
+    <size>(1,1)</size>
+    <comps>
+      <li Class="DMSE.CompProperties_BuildingExtraRenderer">
+        <extraGraphic>
+          <li>
+            <texPath>Things/Building/FieldStructures/smallFrame_top</texPath>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <drawSize>(2,2)</drawSize>
+            <drawOffset>(0,0.01,0)</drawOffset>
+          </li>
+        </extraGraphic>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="DMSE_BaseStructuralFrame">
+    <defName>DMSE_FieldStructure_MediumFrame</defName>
+    <label>medium field frame</label>
+    <description>A decorative frame for field structures.</description>
+    <graphicData>
+      <texPath>Things/Building/FieldStructures/mediumFrame</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3,2)</drawSize>
+      <drawOffset>(0,-0.01,0)</drawOffset>
+    </graphicData>
+    <size>(2,1)</size>
+    <statBases>
+      <MaxHitPoints>650</MaxHitPoints>
+    </statBases>
+    <costList>
+      <Steel>8</Steel>
+    </costList>
+    <comps>
+      <li Class="DMSE.CompProperties_BuildingExtraRenderer">
+        <extraGraphic>
+          <li>
+            <texPath>Things/Building/FieldStructures/mediumFrame_top</texPath>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <drawSize>(3,2)</drawSize>
+            <drawOffset>(0,0.01,0)</drawOffset>
+          </li>
+        </extraGraphic>
+      </li>
+    </comps>
+  </ThingDef>
+
+</Defs>

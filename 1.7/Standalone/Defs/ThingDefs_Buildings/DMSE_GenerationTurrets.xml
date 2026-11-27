@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Mirrored from DMSE 1.7/Defs/ThingDefs_Buildings/DMSE_GenerationTurrets.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand.
+       Loaded only when DMSE is not active (see LoadFolders.xml).
+       由 DMSE 的 .source/Tools/sync_early_standalone.py 自 1.7/Defs/ThingDefs_Buildings/DMSE_GenerationTurrets.xml 複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>DMSE_Bullet_AirburstFrag</defName>
+    <label>airburst fragmentation submunition</label>
+    <thingClass>Fortified.Projectile_ConeExplosive</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Big</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>8</damageAmountBase>
+      <explosionRadius>0.9</explosionRadius>
+      <speed>60</speed>
+    </projectile>
+    <modExtensions>
+      <li Class="Fortified.ExplosiveExtension">
+        <damage>Bomb</damage>
+        <damageAmount>8</damageAmount>
+        <preExplosionOffset>0</preExplosionOffset>
+        <range>2.9</range>
+        <swayAngle>50</swayAngle>
+        <doVisualEffects>true</doVisualEffects>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

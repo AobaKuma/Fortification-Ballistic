@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Mirrored from DMSE 1.7/Defs/WorldObjects_MissileBase.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand.
+       Loaded only when DMSE is not active (see LoadFolders.xml).
+       由 DMSE 的 .source/Tools/sync_early_standalone.py 自 1.7/Defs/WorldObjects_MissileBase.xml 複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+
+  <GenStepDef>
+    <defName>DMSE_MissileBase_GS_ScatterLumps</defName>
+    <order>220</order>
+    <genStep Class="GenStep_ScatterLumpsMineable">
+      <count>3</count>
+    </genStep>
+  </GenStepDef>
+
+  <GenStepDef>
+    <defName>DMSE_MissileBase_GS_ScatterSlag</defName>
+    <order>500</order>
+    <genStep Class="GenStep_ScatterThings">
+      <thingDef>ChunkSlagSteel</thingDef>
+      <count>5</count>
+      <nearPlayerStart>false</nearPlayerStart>
+    </genStep>
+  </GenStepDef>
+
+</Defs>

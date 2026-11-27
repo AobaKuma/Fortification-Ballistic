@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Mirrored from DMSE by .source/Tools/sync_early_standalone.py. Do not edit by hand. -->
+  <DMSE_Building_BallisticRack.label>塔式发射架</DMSE_Building_BallisticRack.label>
+  <DMSE_Building_BallisticRack.description>一座以桁架撑起弹道导弹的开放式发射塔，造价便宜但没有导焰槽，因此发射时会点燃附近的可燃物。\n\n导弹直接在发射塔上装配。\n\n无法建造在重力船上。</DMSE_Building_BallisticRack.description>
+  <!-- EN: small field frame -->
+  <DMSE_FieldStructure_SmallFrame.label>野战构架（小型）</DMSE_FieldStructure_SmallFrame.label>
+  <!-- EN: A decorative frame for field structures. -->
+  <DMSE_FieldStructure_SmallFrame.description>用于野战结构的装饰框架。</DMSE_FieldStructure_SmallFrame.description>
+  <!-- EN: medium field frame -->
+  <DMSE_FieldStructure_MediumFrame.label>野战构架（中型）</DMSE_FieldStructure_MediumFrame.label>
+  <!-- EN: A decorative frame for field structures. -->
+  <DMSE_FieldStructure_MediumFrame.description>用于野战结构的装饰框架。</DMSE_FieldStructure_MediumFrame.description>
+  <DMSE_Incoming_AdvancedBallisticMissile.label>先进弹道导弹（来袭）</DMSE_Incoming_AdvancedBallisticMissile.label>
+  <DMSE_Incoming_Loiter.label>巡飞弹（来袭）</DMSE_Incoming_Loiter.label>
+  <DMSE_Building_LoiteringLauncher.label>轨道发射架</DMSE_Building_LoiteringLauncher.label>
+  <DMSE_Building_LoiteringLauncher.description>一条简易倾斜发射轨，不需要电力，但本身也并不坚固。\n\n打击用巡飞弹能够超视距攻击本地图以外的目标；拦截用巡飞弹则由火控网自动发射。</DMSE_Building_LoiteringLauncher.description>
+  <DMSE_Launch_Loiter.label>巡飞弹（升空）</DMSE_Launch_Loiter.label>
+  <DMSE_Launch_LegacyInterceptor.label>老式拦截巡飞弹（升空）</DMSE_Launch_LegacyInterceptor.label>
+  <DMSE_Launch_AdvancedBallistic.label>先进弹道导弹（升空）</DMSE_Launch_AdvancedBallistic.label>
+  <DMSE_LoiteringRack.label>巡飞弹储存架</DMSE_LoiteringRack.label>
+  <DMSE_LoiteringRack.description>一座存放巡飞弹的架子。存放其中的巡飞弹不会劣化。</DMSE_LoiteringRack.description>
+  <DMSE_Incoming_LegacyBallisticMissile.label>老式弹道导弹（来袭）</DMSE_Incoming_LegacyBallisticMissile.label>
+  <DMSE_Launch_LegacyBallistic.label>老式弹道导弹（升空）</DMSE_Launch_LegacyBallistic.label>
+  <DMSE_StrikePlanningTable.label>打击规划桌</DMSE_StrikePlanningTable.label>
+  <DMSE_StrikePlanningTable.description>以标图桌、弹道表与计算尺人工规划协同导弹打击。波次规划完成后，必须由殖民者在此以研究工作完成弹道计算。无需电力，但打击波次仍受本地图火控雷达的空闲引导通道限制。</DMSE_StrikePlanningTable.description>
+
+</LanguageData>

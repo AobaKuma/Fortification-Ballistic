@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Mirrored from DMSE by .source/Tools/sync_early_standalone.py. Do not edit by hand. -->
+  <DMSE_WorldObject_ArtilleryStrike.label>砲彈</DMSE_WorldObject_ArtilleryStrike.label>
+  <DMSE_WorldObject_ArtilleryStrike.description>飛行中的長程砲彈。</DMSE_WorldObject_ArtilleryStrike.description>
+  <DMSE_WorldObject_Loiter.label>遊蕩彈藥</DMSE_WorldObject_Loiter.label>
+  <DMSE_WorldObject_Loiter.description>一枚飛行中的遊蕩彈藥。</DMSE_WorldObject_Loiter.description>
+  <DMSE_WorldObject_BallisticMissile.label>彈道導彈</DMSE_WorldObject_BallisticMissile.label>
+  <DMSE_WorldObject_BallisticMissile.description>一枚沿高拋彈道飛行的彈道導彈。</DMSE_WorldObject_BallisticMissile.description>
+  <DMSE_WorldObject_IncomingMissile.label>來襲導彈</DMSE_WorldObject_IncomingMissile.label>
+  <DMSE_WorldObject_IncomingMissile.description>一枚正飛向目標的導彈。</DMSE_WorldObject_IncomingMissile.description>
+
+</LanguageData>

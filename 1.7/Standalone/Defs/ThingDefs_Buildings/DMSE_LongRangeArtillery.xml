@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Mirrored from DMSE 1.7/Defs/ThingDefs_Buildings/DMSE_LongRangeArtillery.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand.
+       Loaded only when DMSE is not active (see LoadFolders.xml).
+       由 DMSE 的 .source/Tools/sync_early_standalone.py 自 1.7/Defs/ThingDefs_Buildings/DMSE_LongRangeArtillery.xml 複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+
+  <!-- 世界航跡：WorldObject_ArtilleryStrike 從發射地 Slerp 到目標 tile，抵達後把齊射排進目標地圖。 -->
+  <WorldObjectDef>
+    <defName>DMSE_WorldObject_ArtilleryStrike</defName>
+    <label>artillery shell</label>
+    <description>A long-range artillery shell in flight.</description>
+    <worldObjectClass>Fortified.WorldObject_ArtilleryStrike</worldObjectClass>
+    <texture>UI/DMSE/TravelingMissile</texture>
+    <rotateGraphicWhenTraveling>true</rotateGraphicWhenTraveling>
+    <useDynamicDrawer>true</useDynamicDrawer>
+    <canHaveFaction>true</canHaveFaction>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>UI/DMSE/TravelingMissile_Expanding</expandingIconTexture>
+    <expandingIconPriority>100</expandingIconPriority>
+    <expandingIconDrawSize>0.6</expandingIconDrawSize>
+    <validLaunchTarget>false</validLaunchTarget>
+  </WorldObjectDef>
+
+</Defs>

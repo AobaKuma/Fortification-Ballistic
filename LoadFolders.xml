@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<loadFolders>
+	<!--
+		自 DMSE（The Dead Man's Switch - Expedition）1.7 分出的早期內容（2026-11-27）。defName 保留 DMSE_ 前綴，舊存檔不受影響。
+		DMSE 本體的 Defs 仍直接引用這裡的 def（彈架過濾器、shelterBuildings、研究前置等）；
+		本模組未啟用時，DMSE 改載入自己的 1.7/Standalone 補丁把那些引用拿掉。
+		Early-era content split out of DMSE 1.7 on 2026-11-27. defNames keep the DMSE_ prefix so old saves still load.
+		DMSE's own Defs keep referencing these defs; without this mod, DMSE loads 1.7/Standalone, which removes those references.
+		1.7/Standalone 只在 DMSE 未啟用時載入：DMSE 基礎 def 的複本（由 DMSE 的 .source/Tools/sync_early_standalone.py 產生，勿手改）
+		與 Patches/EarlyWarfare_WithoutDMSE.xml（研究門檻、只有 DMSE 才有的導彈等）。兩邊的 Standalone 互斥，同一個 defName 永遠只載入一份。
+		1.7/Standalone/CE（CE 啟用且 DMSE 未啟用）：DMSE 對上述複本的 CE 補丁，同樣由工具產生。
+		1.7/Standalone loads only without DMSE: generated copies of the DMSE defs this mod needs, plus patches for the DMSE-less setup.
+	-->
+	<v1.7>
+		<li>1.7</li>
+		<li IfModNotActive="Aoba.DeadManSwitch.Expedition,Aoba.DeadManSwitch.Expedition_steam">1.7/Standalone</li>
+		<li IfModActive="CETeam.CombatExtended,CETeam.CombatExtended_steam">1.7/CE</li>
+		<li IfModActive="CETeam.CombatExtended,CETeam.CombatExtended_steam" IfModNotActive="Aoba.DeadManSwitch.Expedition,Aoba.DeadManSwitch.Expedition_steam">1.7/Standalone/CE</li>
+	</v1.7>
+</loadFolders>

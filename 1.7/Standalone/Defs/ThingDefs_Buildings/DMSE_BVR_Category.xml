@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Mirrored from DMSE 1.7/Defs/ThingDefs_Buildings/DMSE_BVR_Category.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand.
+       Loaded only when DMSE is not active (see LoadFolders.xml).
+       由 DMSE 的 .source/Tools/sync_early_standalone.py 自 1.7/Defs/ThingDefs_Buildings/DMSE_BVR_Category.xml 複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+
+  <!-- 超視距作戰建築分頁：雷達、電戰、指揮、發射平台、彈藥架、遠程砲與末端防空砲 -->
+  <DesignationCategoryDef>
+    <defName>DMSE_BVRCategory</defName>
+    <label>BVR warfare</label>
+    <description>Radars, electronic warfare, strike command, missile launchers and racks, long-range guns and terminal air defence.</description>
+    <order>295</order>
+    <specialDesignatorClasses>
+      <li>Designator_Cancel</li>
+      <li>Designator_Deconstruct</li>
+    </specialDesignatorClasses>
+    <researchPrerequisites>
+      <li>DMSE_RadarBasis</li>
+    </researchPrerequisites>
+  </DesignationCategoryDef>
+
+</Defs>

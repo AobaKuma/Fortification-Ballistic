@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Mirrored from DMSE 1.7/Defs/Missile/DMSE_BallisticMissile.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand.
+       Loaded only when DMSE is not active (see LoadFolders.xml).
+       由 DMSE 的 .source/Tools/sync_early_standalone.py 自 1.7/Defs/Missile/DMSE_BallisticMissile.xml 複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+
+  <!-- 空爆戰鬥部：額外 floor(N/5)=1 次攔截擲骰 + N 半徑地面爆炸（用於反彈道攔截）。 -->
+  <Fortified.MissilePartDef>
+    <defName>DMSE_Ballistic_Warhead_Airburst</defName>
+    <label>airburst warhead</label>
+    <designWord>Airburst</designWord>
+    <description>A warhead that detonates above the target to spread fragments over a wide area. Fitted to an interceptor, it can affect several targets at once.</description>
+    <category>Warhead</category>
+    <compatibleBodies><li>DMSE_MissileBody_AdvancedBallistic</li><li>DMSE_MissileBody_LegacyBallistic</li></compatibleBodies>
+    <warheadEffect Class="Fortified.WarheadEffect_Airburst">
+      <groundDamageAmount>120</groundDamageAmount>
+    </warheadEffect>
+    <costList>
+      <Steel>60</Steel>
+      <Chemfuel>60</Chemfuel>
+      <DMSE_TantastenAlloy>10</DMSE_TantastenAlloy>
+    </costList>
+  </Fortified.MissilePartDef>
+
+  <Fortified.MissilePartDef>
+    <defName>DMSE_Ballistic_Warhead_ClusterBomblet</defName>
+    <label>cluster bomblet warhead</label>
+    <designWord>Bomblet</designWord>
+    <description>A warhead that scatters many small fragmentation bomblets. Each bomblet falls on its own, spreading the blasts across the whole area.</description>
+    <category>Warhead</category>
+    <compatibleBodies><li>DMSE_MissileBody_AdvancedBallistic</li><li>DMSE_MissileBody_LegacyBallistic</li></compatibleBodies>
+    <warheadEffect Class="Fortified.WarheadEffect_ClusterBomblets">
+      <projectile>DMSE_Bullet_AirburstFrag</projectile>
+      <clusterBurstCount>6</clusterBurstCount>
+      <countPerCapacity>2</countPerCapacity>
+      <forceMissingRange>9</forceMissingRange>
+      <maxCount>48</maxCount>
+    </warheadEffect>
+    <costList>
+      <Steel>60</Steel>
+      <Chemfuel>40</Chemfuel>
+      <DMSE_TantastenAlloy>10</DMSE_TantastenAlloy>
+    </costList>
+    <researchPrerequisites>
+      <li>DMSE_LoiteringMunitions</li>
+    </researchPrerequisites>
+  </Fortified.MissilePartDef>
+
+  <!-- 鎢芯穿甲：貫穿厚岩頂、2 格爆炸，用於打擊地下設施。 -->
+  <Fortified.MissilePartDef>
+    <defName>DMSE_Ballistic_Warhead_TungstenPenetrator</defName>
+    <label>tungsten penetrator</label>
+    <designWord>Tungsten</designWord>
+    <description>A dense tungsten rod that punches through thick rock roofs before detonating, ideal against underground bunkers.</description>
+    <category>Warhead</category>
+    <compatibleBodies><li>DMSE_MissileBody_AdvancedBallistic</li><li>DMSE_MissileBody_LegacyBallistic</li></compatibleBodies>
+    <warheadEffect Class="Fortified.WarheadEffect_TungstenPenetrator">
+      <damageAmount>200</damageAmount>
+    </warheadEffect>
+    <costList>
+      <DMSE_TantastenAlloy>40</DMSE_TantastenAlloy>
+      <Steel>30</Steel>
+    </costList>
+  </Fortified.MissilePartDef>
+
+  <!-- 慣性：高散布，射程全開。 -->
+  <Fortified.MissilePartDef>
+    <defName>DMSE_Ballistic_Guidance_Inertial</defName>
+    <label>inertial guidance</label>
+    <designWord>Inertial</designWord>
+    <description>Basic inertial guidance that does little more than make sure the missile lands somewhere in the area. Impacts scatter around the center of the target map.</description>
+    <category>Guidance</category>
+    <compatibleBodies><li>DMSE_MissileBody_AdvancedBallistic</li><li>DMSE_MissileBody_LegacyBallistic</li></compatibleBodies>
+    <guidanceType Class="Fortified.GuidanceType_Inertial" />
+    <scatterOffset>0</scatterOffset>
+  </Fortified.MissilePartDef>
+
+  <!-- 空酬載：僅主彈頭。 -->
+  <Fortified.MissilePartDef>
+    <defName>DMSE_Ballistic_Payload_None</defName>
+    <label>no payload</label>
+    <description>No secondary charge. The warhead does all the work.</description>
+    <category>Payload</category>
+    <omitFromDesignName>true</omitFromDesignName>
+    <compatibleBodies><li>DMSE_MissileBody_AdvancedBallistic</li><li>DMSE_MissileBody_LegacyBallistic</li></compatibleBodies>
+    <payloadEffect Class="Fortified.PayloadEffect_None" />
+  </Fortified.MissilePartDef>
+
+  <!-- 子母彈酬載：N 半徑多個子爆炸，覆蓋廣大區域。 -->
+  <Fortified.MissilePartDef>
+    <defName>DMSE_Ballistic_Payload_Cluster</defName>
+    <label>cluster payload</label>
+    <designWord>Cluster</designWord>
+    <description>Scatters submunitions across a wide area, trading concentrated blast for coverage.</description>
+    <category>Payload</category>
+    <compatibleBodies><li>DMSE_MissileBody_AdvancedBallistic</li><li>DMSE_MissileBody_LegacyBallistic</li></compatibleBodies>
+    <payloadEffect Class="Fortified.PayloadEffect_Cluster">
+      <subDamageAmount>80</subDamageAmount>
+    </payloadEffect>
+    <costList>
+      <Steel>50</Steel>
+      <Chemfuel>80</Chemfuel>
+    </costList>
+  </Fortified.MissilePartDef>
+
+  <!-- 反碉堡酬載：穿透厚岩頂後在內部引爆；小半徑高穿甲爆炸，並對爆心附近建築施加額外結構傷害。
+       沒有它（或鎢芯穿甲戰鬥部）的導彈打在厚岩頂上只在岩層表面引爆，導引頭也不鎖定岩頂下的目標。 -->
+  <Fortified.MissilePartDef>
+    <defName>DMSE_Ballistic_Payload_BunkerBuster</defName>
+    <label>bunker buster payload</label>
+    <designWord>Bunker</designWord>
+    <description>A hardened penetrator charge with a delayed fuze. It bores through thick rock roofs and detonates inside, wrecking nearby structures.\n\nWithout this or a penetrator warhead, a missile that hits a mountain detonates on the rock surface, and its seeker ignores targets under thick roofs.</description>
+    <category>Payload</category>
+    <compatibleBodies><li>DMSE_MissileBody_AdvancedBallistic</li><li>DMSE_MissileBody_LegacyBallistic</li></compatibleBodies>
+    <payloadEffect Class="Fortified.PayloadEffect_BunkerBuster">
+      <damageAmount>220</damageAmount>
+      <structureDamage>500</structureDamage>
+    </payloadEffect>
+    <costList>
+      <Steel>60</Steel>
+      <Plasteel>30</Plasteel>
+    </costList>
+  </Fortified.MissilePartDef>
+
+</Defs>

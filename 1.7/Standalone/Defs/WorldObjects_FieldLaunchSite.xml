@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Mirrored from DMSE 1.7/Defs/WorldObjects_FieldLaunchSite.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand.
+       Loaded only when DMSE is not active (see LoadFolders.xml).
+       由 DMSE 的 .source/Tools/sync_early_standalone.py 自 1.7/Defs/WorldObjects_FieldLaunchSite.xml 複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+
+  <!-- 道路：各結構之間以壓實泥土道路連通（最小生成樹），另有一條從中心雷達通往最近地圖邊緣。
+       order 800：排在原版遺跡與地標（500–750）之後，避免路面被它們的地板蓋掉；植被（900）之前，路上不長植物。 -->
+  <GenStepDef>
+    <defName>DMSE_FieldLaunchSite_GS_Roads</defName>
+    <order>800</order>
+    <genStep Class="Fortified.GenStep_FieldLaunchSiteRoads">
+      <roadTerrain>PackedDirt</roadTerrain>
+      <roadWidth>2</roadWidth>
+      <roadToMapEdge>true</roadToMapEdge>
+    </genStep>
+  </GenStepDef>
+
+  <!-- 彈架裝填：結構生成後依站點 rackSupply 的裝填表重裝。 -->
+  <GenStepDef>
+    <defName>DMSE_FieldLaunchSite_GS_RackFill</defName>
+    <order>420</order>
+    <genStep Class="Fortified.GenStep_MissileBaseRackFill" />
+  </GenStepDef>
+
+</Defs>

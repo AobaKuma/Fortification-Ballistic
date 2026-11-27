@@ -1,0 +1,112 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Mirrored from DMSE 1.7/Defs/ThingDefs_Buildings/DMSE_MissileRack.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand.
+       Loaded only when DMSE is not active (see LoadFolders.xml).
+       由 DMSE 的 .source/Tools/sync_early_standalone.py 自 1.7/Defs/ThingDefs_Buildings/DMSE_MissileRack.xml 複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+
+  <!-- 三種導彈儲存架共用的下拉選單（砲塔、自動工作台則併入 DMS 本體的 DMS_Turrets、DMS_Autofacturers） -->
+  <DesignatorDropdownGroupDef>
+    <defName>DMSE_MissileRacks</defName>
+    <label>missile racks</label>
+  </DesignatorDropdownGroupDef>
+
+  <!-- ==================== 巡飛彈 儲存架（1x2） ====================
+       存放巡飛彈彈藥使其停止劣化（CompDurabilityDecay 庇護判定）。 -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>DMSE_LoiteringRack</defName>
+    <label>loitering munition rack</label>
+    <description>A rack that holds loitering munitions. Stored munitions do not deteriorate.</description>
+    <thingClass>Fortified.Building_MissileRack</thingClass>
+    <category>Building</category>
+    <graphicData>
+      <texPath>Things/Building/MissilePlatform/small</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2,3)</drawSize>
+    </graphicData>
+    <rotatable>true</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.45</fillPercent>
+    <staticSunShadowHeight>0.1</staticSunShadowHeight>
+    <drawerType>RealtimeOnly</drawerType>
+    <tickerType>Never</tickerType>
+    <constructEffect>ConstructMetal</constructEffect>
+    <designationCategory>DMSE_BVRCategory</designationCategory>
+    <designatorDropdown>DMSE_MissileRacks</designatorDropdown>
+    <size>(1,2)</size>
+    <selectable>true</selectable>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <WorkToBuild>3500</WorkToBuild>
+      <Flammability>0.4</Flammability>
+      <Mass>20</Mass>
+    </statBases>
+    <costList>
+      <Steel>80</Steel>
+    </costList>
+    <building>
+      <maxItemsInCell>1</maxItemsInCell>
+      <ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+      <fixedStorageSettings>
+        <filter>
+          <thingDefs>
+            <li>DMSE_Missile_Termite</li>
+            <li>DMSE_Missile_LegacyLoiter</li>
+            <li>DMSE_Missile_Shahed</li>
+            <li>DMSE_Missile_Sabre</li>
+            <li>DMSE_Missile_Rheintochter</li>
+          </thingDefs>
+        </filter>
+      </fixedStorageSettings>
+      <defaultStorageSettings>
+        <priority>Important</priority>
+        <filter>
+          <thingDefs>
+            <li>DMSE_Missile_Termite</li>
+            <li>DMSE_Missile_LegacyLoiter</li>
+            <li>DMSE_Missile_Shahed</li>
+            <li>DMSE_Missile_Sabre</li>
+            <li>DMSE_Missile_Rheintochter</li>
+          </thingDefs>
+        </filter>
+      </defaultStorageSettings>
+    </building>
+    <comps>
+      <li Class="Fortified.CompProperties_MissileRackRenderer">
+        <maxStored>1</maxStored>
+        <useNativeDrawSize>true</useNativeDrawSize>
+        <slotOffsets>
+          <li>(0, 0, 0.1)</li>
+        </slotOffsets>
+        <south>
+          <slotOffsets>
+            <li>(0, 0, 0.1)</li>
+          </slotOffsets>
+          <rotation>180</rotation>
+        </south>
+        <east>
+          <slotOffsets>
+            <li>(0, 0, 0.1)</li>
+          </slotOffsets>
+          <rotation>90</rotation>
+        </east>
+        <west>
+          <slotOffsets>
+            <li>(0, 0, 0.1)</li>
+          </slotOffsets>
+          <rotation>-90</rotation>
+        </west>
+      </li>
+    </comps>
+    <inspectorTabs>
+      <li>RimWorld.ITab_Storage</li>
+      <li>Fortified.ITab_MissileInventory</li>
+    </inspectorTabs>
+    <researchPrerequisites>
+      <li>DMSE_LoiteringMunitions</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+</Defs>

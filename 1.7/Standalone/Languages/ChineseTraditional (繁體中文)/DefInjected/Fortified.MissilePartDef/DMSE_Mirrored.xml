@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Mirrored from DMSE by .source/Tools/sync_early_standalone.py. Do not edit by hand. -->
+  <DMSE_Ballistic_Warhead_Airburst.designWord>空爆</DMSE_Ballistic_Warhead_Airburst.designWord>
+  <DMSE_Ballistic_Warhead_ClusterBomblet.designWord>子母</DMSE_Ballistic_Warhead_ClusterBomblet.designWord>
+  <DMSE_Ballistic_Warhead_TungstenPenetrator.designWord>鎢芯</DMSE_Ballistic_Warhead_TungstenPenetrator.designWord>
+  <DMSE_Ballistic_Guidance_Inertial.designWord>慣性</DMSE_Ballistic_Guidance_Inertial.designWord>
+  <DMSE_Ballistic_Payload_Cluster.designWord>集束</DMSE_Ballistic_Payload_Cluster.designWord>
+  <DMSE_Ballistic_Payload_BunkerBuster.designWord>反碉堡</DMSE_Ballistic_Payload_BunkerBuster.designWord>
+  <DMSE_Ballistic_Warhead_Airburst.label>空爆彈頭</DMSE_Ballistic_Warhead_Airburst.label>
+  <DMSE_Ballistic_Warhead_Airburst.description>在目標上空引爆、把破片灑向大範圍的彈頭。裝配在防空攔截彈時，能夠一次對多枚攔截目標生效。</DMSE_Ballistic_Warhead_Airburst.description>
+  <DMSE_Ballistic_Warhead_ClusterBomblet.label>子母彈彈頭</DMSE_Ballistic_Warhead_ClusterBomblet.label>
+  <DMSE_Ballistic_Warhead_ClusterBomblet.description>灑出大量小型破片子彈的彈頭。每枚子彈各自落下將爆炸散佈到整片區域。</DMSE_Ballistic_Warhead_ClusterBomblet.description>
+  <DMSE_Ballistic_Warhead_TungstenPenetrator.label>鎢合金穿透彈頭</DMSE_Ballistic_Warhead_TungstenPenetrator.label>
+  <DMSE_Ballistic_Warhead_TungstenPenetrator.description>一根高密度鎢棒，能夠貫穿厚岩頂後引爆，非常適合對付地下掩體工事。</DMSE_Ballistic_Warhead_TungstenPenetrator.description>
+  <DMSE_Ballistic_Guidance_Inertial.label>慣性導引</DMSE_Ballistic_Guidance_Inertial.label>
+  <DMSE_Ballistic_Guidance_Inertial.description>基本的慣性導引，基本上就是只能確保導彈能夠落在這片區域內。落點會散布在目標地圖中央附近。</DMSE_Ballistic_Guidance_Inertial.description>
+  <DMSE_Ballistic_Payload_None.label>無酬載</DMSE_Ballistic_Payload_None.label>
+  <DMSE_Ballistic_Payload_None.description>沒有二次裝藥，全靠彈頭本身。</DMSE_Ballistic_Payload_None.description>
+  <DMSE_Ballistic_Payload_Cluster.label>集束酬載</DMSE_Ballistic_Payload_Cluster.label>
+  <DMSE_Ballistic_Payload_Cluster.description>把子彈藥灑向大範圍，以集中的爆炸威力換取覆蓋面積。</DMSE_Ballistic_Payload_Cluster.description>
+  <DMSE_Ballistic_Payload_BunkerBuster.label>反碉堡酬載</DMSE_Ballistic_Payload_BunkerBuster.label>
+  <DMSE_Ballistic_Payload_BunkerBuster.description>一種強化外殼、延時引信的穿透裝藥。能鑽穿厚岩頂後在內部引爆，摧毀附近的建築。\n\n沒有它或穿透彈頭時，擊中山體的導彈只會在岩石表面爆炸，尋標器也會忽略厚頂之下的目標。</DMSE_Ballistic_Payload_BunkerBuster.description>
+  <DMSE_LegacyBallistic_Warhead_Amatol.designWord>阿馬托</DMSE_LegacyBallistic_Warhead_Amatol.designWord>
+  <DMSE_LegacyBallistic_Warhead_Trialen.designWord>特里亞倫</DMSE_LegacyBallistic_Warhead_Trialen.designWord>
+  <DMSE_LegacyBallistic_Warhead_Amatol.label>阿馬托炸藥彈頭</DMSE_LegacyBallistic_Warhead_Amatol.label>
+  <DMSE_LegacyBallistic_Warhead_Amatol.description>一枚裝填阿瑪托炸藥的大型簡易彈頭，穩定又便宜，用工業材料就能製造。除了炸出一個大洞，沒有別的效果。</DMSE_LegacyBallistic_Warhead_Amatol.description>
+  <DMSE_LegacyBallistic_Warhead_Trialen.label>特里亞倫炸藥彈頭</DMSE_LegacyBallistic_Warhead_Trialen.label>
+  <DMSE_LegacyBallistic_Warhead_Trialen.description>一枚裝填特里亞倫炸藥的彈頭，帶有燃燒成分，爆炸會在彈坑周圍引發火災。比阿瑪托彈頭稍貴。</DMSE_LegacyBallistic_Warhead_Trialen.description>
+
+</LanguageData>
