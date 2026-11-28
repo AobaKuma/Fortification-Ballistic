@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!-- Mirrored from DMSE 1.7/CE/Languages/ChineseTraditional (繁體中文)/DefInjected/ThingCategoryDef/DMSE_37x250mmFlak_Early.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand; loaded only when DMSE is not active. 由 DMSE 的同步工具複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+<LanguageData>
+
+  <!-- EN: 37x250mmR flak -->
+  <DMSE_Ammo37x250mmFlak.label>37x250mmR 高射砲砲彈</DMSE_Ammo37x250mmFlak.label>
+
+</LanguageData>

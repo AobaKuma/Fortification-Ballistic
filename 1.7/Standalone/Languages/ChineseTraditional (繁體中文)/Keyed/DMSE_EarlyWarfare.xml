@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Mirrored from DMSE 1.7/Languages/ChineseTraditional (繁體中文)/Keyed/DMSE_EarlyWarfare.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand; loaded only when DMSE is not active. 由 DMSE 的同步工具複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+<LanguageData>
+
+  <DMSE.EarlyLaunchSite.SpawnedLetter>{0}在{1}的{2}方 {3} 格處架設了一處舊式導彈陣地。它緩慢的脈衝噴射巡飛彈能打擊你的殖民地，陣地本身沒有攔截彈。\n\n摧毀火控雷達即可瓦解此陣地。</DMSE.EarlyLaunchSite.SpawnedLetter>
+
+</LanguageData>

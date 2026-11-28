@@ -75,7 +75,7 @@
 					</li>
 				</value>
 			</li>
-			<!-- V2 的特里亞倫戰鬥部：同上（分開寫：彈道零件會被 Early Warfare 單獨載入時的複本帶走）。 -->
+			<!-- V2 的特里亞倫戰鬥部：同上（分開寫：彈道零件會被 Fortification - Ballistic 單獨載入時的複本帶走）。 -->
 			<!-- Patches/Missiles_CE.xml -->
 			<li Class="PatchOperationAddModExtension">
 				<xpath>Defs/Fortified.MissilePartDef[defName="DMSE_LegacyBallistic_Warhead_Trialen"]</xpath>

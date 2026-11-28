@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!-- Mirrored from DMSE 1.7/CE/Languages/ChineseSimplified (简体中文)/DefInjected/ThingDef/DMSE_37x250mmFlak_Early.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand; loaded only when DMSE is not active. 由 DMSE 的同步工具複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+<LanguageData>
+
+  <!-- EN: 37x250mmR flak cartridge (AP) -->
+  <DMSE_Ammo_37x250mmFlak_AP.label>37x250mmR 高射炮弹（穿甲弹）</DMSE_Ammo_37x250mmFlak_AP.label>
+
+  <!-- EN: 37x250mmR flak cartridge (AP-I) -->
+  <DMSE_Ammo_37x250mmFlak_Incendiary.label>37x250mmR 高射炮弹（穿甲燃烧弹）</DMSE_Ammo_37x250mmFlak_Incendiary.label>
+
+  <!-- EN: 37x250mmR flak cartridge (AP-HE) -->
+  <DMSE_Ammo_37x250mmFlak_HE.label>37x250mmR 高射炮弹（穿甲高爆弹）</DMSE_Ammo_37x250mmFlak_HE.label>
+
+  <!-- EN: 37x250mmR flak bullet (AP) -->
+  <DMSE_Bullet_37x250mmFlak_AP.label>37x250mmR 高射炮弹头（穿甲弹）</DMSE_Bullet_37x250mmFlak_AP.label>
+
+  <!-- EN: 37x250mmR flak bullet (AP-I) -->
+  <DMSE_Bullet_37x250mmFlak_Incendiary.label>37x250mmR 高射炮弹头（穿甲燃烧弹）</DMSE_Bullet_37x250mmFlak_Incendiary.label>
+
+  <!-- EN: 37x250mmR flak bullet (AP-HE) -->
+  <DMSE_Bullet_37x250mmFlak_HE.label>37x250mmR 高射炮弹头（穿甲高爆弹）</DMSE_Bullet_37x250mmFlak_HE.label>
+
+</LanguageData>

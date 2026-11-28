@@ -3,7 +3,7 @@
 
   <!-- Mirrored from DMSE by .source/Tools/sync_early_standalone.py. Do not edit by hand. -->
   <DMSE_Building_BallisticRack.label>塔式发射架</DMSE_Building_BallisticRack.label>
-  <DMSE_Building_BallisticRack.description>一座以桁架撑起弹道导弹的开放式发射塔，造价便宜但没有导焰槽，因此发射时会点燃附近的可燃物。\n\n导弹直接在发射塔上装配。\n\n无法建造在重力船上。</DMSE_Building_BallisticRack.description>
+  <DMSE_Building_BallisticRack.description>一座以桁架撑起弹道导弹的开放式发射塔，造价便宜但没有导焰槽，因此发射时会点燃附近的可燃物。\n\n导弹直接在发射塔上装配。\n\n无法建造在逆重船上。</DMSE_Building_BallisticRack.description>
   <!-- EN: small field frame -->
   <DMSE_FieldStructure_SmallFrame.label>野战构架（小型）</DMSE_FieldStructure_SmallFrame.label>
   <!-- EN: A decorative frame for field structures. -->

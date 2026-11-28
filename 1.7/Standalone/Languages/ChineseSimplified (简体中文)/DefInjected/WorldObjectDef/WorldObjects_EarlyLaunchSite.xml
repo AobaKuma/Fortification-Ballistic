@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Mirrored from DMSE 1.7/Languages/ChineseSimplified (简体中文)/DefInjected/WorldObjectDef/WorldObjects_EarlyLaunchSite.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand; loaded only when DMSE is not active. 由 DMSE 的同步工具複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+<LanguageData>
+
+  <DMSE_EarlyLaunchSite.label>旧式导弹阵地</DMSE_EarlyLaunchSite.label>
+  <DMSE_EarlyLaunchSite.description>一处以声学反射镜、手动火控雷达与发射轨构成的简陋导弹阵地。它发射缓慢且不精准的脉冲喷射巡飞弹，并以少量无线电指令制导的老式拦截巡飞弹自卫。</DMSE_EarlyLaunchSite.description>
+
+</LanguageData>

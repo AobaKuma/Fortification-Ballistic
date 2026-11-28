@@ -19,5 +19,5 @@
 	<loadAfter>
 		<li>AOBA.Framework</li>
 	</loadAfter>
-	<description>Early-era missile warfare in rimworld. the acoustic warning mirror, the hand-aimed fire-control radar, the rotary launch rail, the Flak 43 legacy flak gun, the towed heavy mortar, the V1 pulsejet loitering munition and the Rheintochter radio-command interceptor, together with the "early warning and manual fire control" research.</description>
+	<description>Early-era missile warfare in rimworld. the acoustic warning mirror, the hand-aimed fire-control radar, the rotary launch rail, the Flak 43 legacy flak gun, the towed heavy mortar, the V1 pulsejet loitering munition and the Rheintochter radio-command interceptor, together with the "early warning and manual fire control" research. This content is part of The Dead Man's Switch - Expedition; when that mod is active, it provides the content and this mod loads nothing extra.</description>
 </ModMetaData>

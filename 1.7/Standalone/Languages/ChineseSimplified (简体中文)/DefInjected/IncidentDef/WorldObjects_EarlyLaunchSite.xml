@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Mirrored from DMSE 1.7/Languages/ChineseSimplified (简体中文)/DefInjected/IncidentDef/WorldObjects_EarlyLaunchSite.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand; loaded only when DMSE is not active. 由 DMSE 的同步工具複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+<LanguageData>
+
+  <DMSE_EarlyLaunchSiteDeployed.label>旧式导弹阵地部署</DMSE_EarlyLaunchSiteDeployed.label>
+  <DMSE_EarlyLaunchSiteDeployed.letterLabel>敌方导弹阵地</DMSE_EarlyLaunchSiteDeployed.letterLabel>
+
+</LanguageData>

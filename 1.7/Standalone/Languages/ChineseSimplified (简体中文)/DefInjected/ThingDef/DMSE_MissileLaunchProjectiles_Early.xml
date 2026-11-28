@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Mirrored from DMSE 1.7/Languages/ChineseSimplified (简体中文)/DefInjected/ThingDef/DMSE_MissileLaunchProjectiles_Early.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand; loaded only when DMSE is not active. 由 DMSE 的同步工具複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+<LanguageData>
+
+  <DMSE_Launch_LegacyLoiter.label>老式巡飞弹（升空）</DMSE_Launch_LegacyLoiter.label>
+
+</LanguageData>

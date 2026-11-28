@@ -2,20 +2,20 @@
 
 <loadFolders>
 	<!--
-		自 DMSE（The Dead Man's Switch - Expedition）1.7 分出的早期內容（2026-11-27）。defName 保留 DMSE_ 前綴，舊存檔不受影響。
-		DMSE 本體的 Defs 仍直接引用這裡的 def（彈架過濾器、shelterBuildings、研究前置等）；
-		本模組未啟用時，DMSE 改載入自己的 1.7/Standalone 補丁把那些引用拿掉。
-		Early-era content split out of DMSE 1.7 on 2026-11-27. defNames keep the DMSE_ prefix so old saves still load.
-		DMSE's own Defs keep referencing these defs; without this mod, DMSE loads 1.7/Standalone, which removes those references.
-		1.7/Standalone 只在 DMSE 未啟用時載入：DMSE 基礎 def 的複本（由 DMSE 的 .source/Tools/sync_early_standalone.py 產生，勿手改）
-		與 Patches/EarlyWarfare_WithoutDMSE.xml（研究門檻、只有 DMSE 才有的導彈等）。兩邊的 Standalone 互斥，同一個 defName 永遠只載入一份。
-		1.7/Standalone/CE（CE 啟用且 DMSE 未啟用）：DMSE 對上述複本的 CE 補丁，同樣由工具產生。
-		1.7/Standalone loads only without DMSE: generated copies of the DMSE defs this mod needs, plus patches for the DMSE-less setup.
+		本模組的內容全部來自 DMSE（The Dead Man's Switch - Expedition）：聲學鏡、老式火控雷達、旋轉發射架、Flak 43、重迫擊砲、
+		V1、萊茵女兒、研究「早期預警與人工火控」與舊式導彈陣地。2026-11-27 曾從 DMSE 分出，2026-11-29 移回 DMSE（defName 不變）。
+		DMSE 啟用時由 DMSE 自己載入這些內容，本模組什麼都不載入，不會重複。
+		1.7/Standalone 只在 DMSE 未啟用時載入：上述內容與其依賴的 DMSE 基礎 def 的複本（由 DMSE 的
+		.source/Tools/sync_early_standalone.py 產生，勿手改），加上手寫的 Patches/EarlyWarfare_WithoutDMSE.xml（研究門檻、只有 DMSE 才有的導彈等）。
+		1.7/Standalone/CE（CE 啟用且 DMSE 未啟用）：對應的 CE 彈藥、翻譯與補丁，同樣由工具產生。
+
+		All content of this mod lives in DMSE. With DMSE active, DMSE loads it and this mod loads nothing, so nothing is duplicated.
+		1.7/Standalone loads only without DMSE: generated copies of that content and of the DMSE defs it needs, plus hand-written
+		patches for the DMSE-less setup. 1.7/Standalone/CE adds the matching Combat Extended files.
 	-->
 	<v1.7>
 		<li>1.7</li>
 		<li IfModNotActive="Aoba.DeadManSwitch.Expedition,Aoba.DeadManSwitch.Expedition_steam">1.7/Standalone</li>
-		<li IfModActive="CETeam.CombatExtended,CETeam.CombatExtended_steam">1.7/CE</li>
 		<li IfModActive="CETeam.CombatExtended,CETeam.CombatExtended_steam" IfModNotActive="Aoba.DeadManSwitch.Expedition,Aoba.DeadManSwitch.Expedition_steam">1.7/Standalone/CE</li>
 	</v1.7>
 </loadFolders>

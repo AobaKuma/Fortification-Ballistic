@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Mirrored from DMSE 1.7/Languages/ChineseTraditional (繁體中文)/DefInjected/GenStepDef/WorldObjects_EarlyLaunchSite.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand; loaded only when DMSE is not active. 由 DMSE 的同步工具複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+<LanguageData>
+
+  <DMSE_EarlyLaunchSite_GS_Structures.genStep.groups.0.label>聲學預警哨</DMSE_EarlyLaunchSite_GS_Structures.genStep.groups.0.label>
+  <DMSE_EarlyLaunchSite_GS_Structures.genStep.groups.1.label>火控哨</DMSE_EarlyLaunchSite_GS_Structures.genStep.groups.1.label>
+  <DMSE_EarlyLaunchSite_GS_Structures.genStep.groups.2.label>發射陣地</DMSE_EarlyLaunchSite_GS_Structures.genStep.groups.2.label>
+  <DMSE_EarlyLaunchSite_GS_Structures.genStep.groups.3.label>彈藥庫</DMSE_EarlyLaunchSite_GS_Structures.genStep.groups.3.label>
+  <DMSE_EarlyLaunchSite_GS_Structures.genStep.groups.4.label>高射砲陣地</DMSE_EarlyLaunchSite_GS_Structures.genStep.groups.4.label>
+  <DMSE_EarlyLaunchSite_GS_Structures.genStep.groups.5.label>乘員宿舍</DMSE_EarlyLaunchSite_GS_Structures.genStep.groups.5.label>
+
+</LanguageData>
