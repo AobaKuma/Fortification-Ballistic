@@ -87,16 +87,21 @@
     <payloadEffect Class="Fortified.PayloadEffect_None" />
   </Fortified.MissilePartDef>
 
-  <!-- 子母彈酬載：N 半徑多個子爆炸，覆蓋廣大區域。 -->
+  <!-- 子母彈酬載：真的撒出實體子彈藥（DMSE_Bullet_ClusterBomblet），逐枚從上方落地引爆；
+       12 + 2N 枚（N=9 → 30、V2 N=5 → 22），撒佈半徑 10 格。2026-11-30 前是 PayloadEffect_Cluster 的「多點爆炸」。 -->
   <Fortified.MissilePartDef>
     <defName>DMSE_Ballistic_Payload_Cluster</defName>
     <label>cluster payload</label>
     <designWord>Cluster</designWord>
-    <description>Scatters submunitions across a wide area, trading concentrated blast for coverage.</description>
+    <description>A dispenser that opens high over the target and releases dozens of dual-purpose bomblets. Each one falls on its own and detonates where it lands, blanketing a wide area. Bomblets punch through thin roofs but are stopped by thick rock.</description>
     <category>Payload</category>
     <compatibleBodies><li>DMSE_MissileBody_AdvancedBallistic</li><li>DMSE_MissileBody_LegacyBallistic</li></compatibleBodies>
-    <payloadEffect Class="Fortified.PayloadEffect_Cluster">
-      <subDamageAmount>80</subDamageAmount>
+    <payloadEffect Class="Fortified.PayloadEffect_ClusterBomblets">
+      <projectile>DMSE_Bullet_ClusterBomblet</projectile>
+      <clusterBurstCount>12</clusterBurstCount>
+      <countPerCapacity>2</countPerCapacity>
+      <forceMissingRange>10</forceMissingRange>
+      <maxCount>40</maxCount>
     </payloadEffect>
     <costList>
       <Steel>50</Steel>

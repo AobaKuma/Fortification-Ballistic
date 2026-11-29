@@ -19,7 +19,7 @@
   <DMSE_Ballistic_Payload_None.label>无酬载</DMSE_Ballistic_Payload_None.label>
   <DMSE_Ballistic_Payload_None.description>没有二次装药，全靠弹头本身。</DMSE_Ballistic_Payload_None.description>
   <DMSE_Ballistic_Payload_Cluster.label>集束酬载</DMSE_Ballistic_Payload_Cluster.label>
-  <DMSE_Ballistic_Payload_Cluster.description>把子弹药洒向大范围，以集中的爆炸威力换取覆盖面积。</DMSE_Ballistic_Payload_Cluster.description>
+  <DMSE_Ballistic_Payload_Cluster.description>在目标高空开启的撒布器，放出数十枚双用途子炸弹。每枚各自落下、在着地处引爆，覆盖大片区域。子炸弹能打穿薄屋顶，但会被厚岩顶挡下。</DMSE_Ballistic_Payload_Cluster.description>
   <DMSE_Ballistic_Payload_BunkerBuster.label>反碉堡酬载</DMSE_Ballistic_Payload_BunkerBuster.label>
   <DMSE_Ballistic_Payload_BunkerBuster.description>一种强化外壳、延时引信的穿透装药。能钻穿厚岩顶后在内部引爆，摧毁附近的建筑。\n\n没有它或穿透弹头时，击中山体的导弹只会在岩石表面爆炸，导引头也会忽略厚顶之下的目标。</DMSE_Ballistic_Payload_BunkerBuster.description>
   <DMSE_LegacyBallistic_Warhead_Amatol.designWord>阿马托</DMSE_LegacyBallistic_Warhead_Amatol.designWord>

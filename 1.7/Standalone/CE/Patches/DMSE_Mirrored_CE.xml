@@ -55,16 +55,6 @@
 					</li>
 				</value>
 			</li>
-			<!-- 子母酬載：一次打出很多次小爆炸，每次的彈片減半，避免投射物數量爆量。 -->
-			<!-- Patches/Missiles_CE.xml -->
-			<li Class="PatchOperationAddModExtension">
-				<xpath>Defs/Fortified.MissilePartDef[defName="DMSE_Ballistic_Payload_Cluster"]</xpath>
-				<value>
-					<li Class="FortifiedCE.ModExtension_CEExplosion">
-						<fragmentScale>0.5</fragmentScale>
-					</li>
-				</value>
-			</li>
 			<!-- 空爆戰鬥部：以破片殺傷為主。 -->
 			<!-- Patches/Missiles_CE.xml -->
 			<li Class="PatchOperationAddModExtension">
@@ -91,6 +81,14 @@
 			<!-- Patches/Missiles_CE.xml -->
 			<li Class="PatchOperationAdd">
 				<xpath>Defs/ThingDef[defName="DMSE_Bullet_AirburstFrag"]/projectile</xpath>
+				<value>
+					<armorPenetrationBase>62</armorPenetrationBase>
+				</value>
+			</li>
+			<!-- 子母酬載的雙用途子炸彈：已有原版 armorPenetrationBase，換成 CE 刻度。 -->
+			<!-- Patches/Missiles_CE.xml -->
+			<li Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="DMSE_Bullet_ClusterBomblet"]/projectile/armorPenetrationBase</xpath>
 				<value>
 					<armorPenetrationBase>62</armorPenetrationBase>
 				</value>

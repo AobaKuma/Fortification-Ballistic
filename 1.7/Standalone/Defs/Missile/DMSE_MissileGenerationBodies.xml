@@ -5,34 +5,6 @@
        Loaded only when DMSE is not active (see LoadFolders.xml).
        由 DMSE 的 .source/Tools/sync_early_standalone.py 自 1.7/Defs/Missile/DMSE_MissileGenerationBodies.xml 複製，請勿手改；只在 DMSE 未啟用時載入。 -->
 
-  <!-- 民兵三型：極高速再入（等離子鞘使雷達可見），窗口最短 -->
-  <ThingDef ParentName="DMSE_MissileIncomingProjectileBase">
-    <defName>DMSE_Incoming_AdvancedBallisticMissile</defName>
-    <label>advanced ballistic missile (incoming)</label>
-    <thingClass>Fortified.Projectile_MissileIncoming</thingClass>
-    <graphicData>
-      <texPath>Things/Missile/Minuteman/skyFaller_incoming</texPath>
-      <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>6.43</drawSize>
-    </graphicData>
-    <size>(1,1)</size>
-    <modExtensions>
-      <li Class="Fortified.MissileFlightExtension">
-        <shadowSize>(4, 4)</shadowSize>
-        <rotateGraphicTowardsDirection>true</rotateGraphicTowardsDirection>
-        <speed>1</speed>
-      </li>
-      <li Class="Fortified.AirTargetExtension">
-        <distanceLevel>2</distanceLevel>
-        <stealthLevel>2</stealthLevel>
-        <speed>95</speed>
-        <altitude>100000</altitude>
-        <!-- 高超音速再入彈頭：迫近防禦（CIWS）命中率只剩 5%。 -->
-        <terminalInterceptFactor>0.05</terminalInterceptFactor>
-      </li>
-    </modExtensions>
-  </ThingDef>
-
   <!-- ══════════════════════════════════════════════════════════════
        一、老式彈道導彈（V2）— 彈道階，塔式發射架／戰略導彈發射井內直接裝配
        ══════════════════════════════════════════════════════════════ -->

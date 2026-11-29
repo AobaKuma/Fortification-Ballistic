@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Mirrored from DMSE 1.7/Defs/Missile/DMSE_StrategicPayloads.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand.
+       Loaded only when DMSE is not active (see LoadFolders.xml).
+       由 DMSE 的 .source/Tools/sync_early_standalone.py 自 1.7/Defs/Missile/DMSE_StrategicPayloads.xml 複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+
+  <!-- 子母彈酬載的子彈藥：高空撒出、從上方落下（flyOverhead：越過牆壁，打穿薄屋頂，被厚岩頂擋下），
+       落地以 1.9 格的雙用途（破甲＋破片）爆炸引爆。 -->
+  <ThingDef ParentName="BaseBullet">
+    <defName>DMSE_Bullet_ClusterBomblet</defName>
+    <label>dual-purpose bomblet</label>
+    <thingClass>Projectile_Explosive</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/ShellHighExplosive</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+      <drawSize>0.6</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>30</damageAmountBase>
+      <armorPenetrationBase>0.45</armorPenetrationBase>
+      <explosionRadius>1.9</explosionRadius>
+      <speed>24</speed>
+      <flyOverhead>true</flyOverhead>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <soundExplode>MortarBomb_Explode</soundExplode>
+    </projectile>
+  </ThingDef>
+
+</Defs>

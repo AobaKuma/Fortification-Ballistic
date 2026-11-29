@@ -90,6 +90,21 @@
 		<xpath>Defs/Fortified.MissilePartDef/compatibleBodies/li[starts-with(., "DMSE_MissileBody_") and not(. = "DMSE_MissileBody_LegacyBallistic" or . = "DMSE_MissileBody_LegacyLoiter" or . = "DMSE_MissileBody_LegacyInterceptor" or . = "DMSE_MissileBody_Loiter")]</xpath>
 	</Operation>
 
+	<!-- 塔式發射架的預設離場／落點 skyfaller 在 DMSE 是先進彈道（民兵三型），單獨載入時只有 V2：改指向老式彈道。 -->
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="DMSE_Building_BallisticRack"]/comps/li[@Class="Fortified.CompProperties_BallisticLauncher"]/skyfaller</xpath>
+		<value>
+			<skyfaller>DMSE_Launch_LegacyBallistic</skyfaller>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="DMSE_Building_BallisticRack"]/comps/li[@Class="Fortified.CompProperties_BallisticLauncher"]/skyfallerIncoming</xpath>
+		<value>
+			<skyfallerIncoming>DMSE_Incoming_LegacyBallisticMissile</skyfallerIncoming>
+		</value>
+	</Operation>
+
 	<!-- 4) DMSE.dll 的類別 -->
 	<Operation Class="PatchOperationAttributeSet">
 		<xpath>Defs/ThingDef/comps/li[@Class="DMSE.CompProperties_BuildingExtraRenderer"]</xpath>
