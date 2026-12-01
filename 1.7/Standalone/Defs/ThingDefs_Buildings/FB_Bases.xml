@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ==================================================================
+       砲塔基底（Flak 43 用）。以 DMS 本體的 DMS_BaseCannonBuilding 為藍本，差異：
+         - 不含 DMS.dll 的休眠 Comp（CompProperties_CanBeDormant_NPCChance 與配套的 CompProperties_WakeUpDormant）
+           與 receivesSignals；Flak 43 用 <comps Inherit="false">，本來就不繼承基底的 comps。
+         - designationCategory 用本模組的 DMSE_BVRCategory。
+       用獨立的名字，與 DMS 本體同時啟用時不會重名。CE 下的 thingClass 見 CE/Patches/EarlyTurrets_CE.xml。
+
+       Turret base for the legacy flak gun, modelled on DMS core's DMS_BaseCannonBuilding without its DMS.dll comps.
+       ================================================================== -->
+  <ThingDef Name="FB_BaseCannonBuilding" ParentName="BuildingBase" Abstract="True">
+    <thingClass>Building_TurretGun</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <damageData>
+        <rect>(0.38,0.2,0.56375,0.8)</rect>
+        <cornerTL>Damage/Corner</cornerTL>
+      </damageData>
+      <shadowData>
+        <offset>(0,-0.25,-0.25)</offset>
+        <volume>(0.5,0.5,0.5)</volume>
+      </shadowData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <stealable>false</stealable>
+    <rotatable>true</rotatable>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.75</fillPercent>
+    <tickerType>Normal</tickerType>
+    <designationCategory>DMSE_BVRCategory</designationCategory>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <comps>
+      <li Class="CompProperties_Forbiddable" />
+      <li Class="CompProperties_Flickable" />
+    </comps>
+    <modExtensions>
+      <li Class="Fortified.ForceTargetableExtension" />
+    </modExtensions>
+    <building>
+      <ai_combatDangerous>true</ai_combatDangerous>
+    </building>
+    <placeWorkers>
+      <li>PlaceWorker_TurretTop</li>
+      <li>PlaceWorker_ShowTurretRadius</li>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <uiIconScale>1.1</uiIconScale>
+    <statBases>
+      <Mass>150</Mass>
+    </statBases>
+    <researchPrerequisites>
+      <li>HeavyTurrets</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+</Defs>

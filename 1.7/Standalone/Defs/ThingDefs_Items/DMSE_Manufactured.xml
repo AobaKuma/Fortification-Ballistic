@@ -1,9 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
-  <!-- Mirrored from DMSE 1.7/Defs/ThingDefs_Items/DMSE_Manufactured.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand.
-       Loaded only when DMSE is not active (see LoadFolders.xml).
-       由 DMSE 的 .source/Tools/sync_early_standalone.py 自 1.7/Defs/ThingDefs_Items/DMSE_Manufactured.xml 複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+  <!-- Fortification - Ballistic 獨立運行內容：只依賴 Core 與 FFF，DMSE 未啟用時載入（見 LoadFolders.xml）；defName 與 DMSE 相同，DMSE 啟用時改由 DMSE 提供。 Standalone content: depends only on Core and FFF; loaded when DMSE is not active. -->
 
   <ThingDef ParentName="ResourceBase" Name="DMSE_ResourceBase" Abstract="true">
     <tradeability>Sellable</tradeability>

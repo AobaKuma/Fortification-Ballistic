@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<!-- Mirrored from DMSE 1.7/Defs/ThingDefs_Buildings/DMSE_HeavyMortar.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand; loaded only when DMSE is not active. 由 DMSE 的同步工具複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+<!-- Fortification - Ballistic 獨立運行內容：只依賴 Core 與 FFF，DMSE 未啟用時載入（見 LoadFolders.xml）；defName 與 DMSE 相同，DMSE 啟用時改由 DMSE 提供。 Standalone content: depends only on Core and FFF; loaded when DMSE is not active. -->
 <Defs>
 
   <!-- ==================== 重型迫擊砲（2x2，超視距火砲）====================
@@ -20,7 +20,7 @@
     <graphicData>
       <texPath>Things/Turrets/WheeledTripod</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
-      <!-- 全黑遮罩（WheeledTripod_*m.png）：砲架以材料建造，但不套用材料顏色。 -->
+      <!-- 全黑遮罩（WheeledTripod_*m.png）：不套用任何染色。 -->
       <shaderType>CutoutComplex</shaderType>
       <drawSize>(2.4,2.4)</drawSize>
       <damageData>
@@ -43,17 +43,19 @@
       <Mass>55</Mass>
     </statBases>
     <costList>
-      <Steel>240</Steel>
+      <Steel>330</Steel>
       <ComponentIndustrial>8</ComponentIndustrial>
     </costList>
-    <costStuffCount>90</costStuffCount>
+    <!-- 非材料建造：清掉 BaseArtilleryBuilding 繼承的 Metallic 材料類別與 costStuffCount；
+         原本 90 材料併入鋼鐵（240 → 330）。 -->
+    <stuffCategories Inherit="False" />
+    <costStuffCount>0</costStuffCount>
     <!-- 原版迫擊砲研究＋雷達網（單獨載入時雷達網換成 DMSE_RadarBasis，見 Standalone 補丁）。 -->
     <researchPrerequisites Inherit="False">
       <li>Mortars</li>
-      <li>DMSE_RadarNetwork</li>
+      <li>DMSE_RadarBasis</li>
     </researchPrerequisites>
     <designationCategory>DMSE_BVRCategory</designationCategory>
-    <designatorDropdown>DMS_Turrets</designatorDropdown>
     <building>
       <turretGunDef>DMSE_Gun_HeavyMortar</turretGunDef>
       <turretTopDrawSize>2.6</turretTopDrawSize>

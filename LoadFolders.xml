@@ -2,16 +2,15 @@
 
 <loadFolders>
 	<!--
-		本模組的內容全部來自 DMSE（The Dead Man's Switch - Expedition）：聲學鏡、老式火控雷達、旋轉發射架、Flak 43、重迫擊砲、
-		V1、萊茵女兒、研究「早期預警與人工火控」與舊式導彈陣地。2026-11-27 曾從 DMSE 分出，2026-11-29 移回 DMSE（defName 不變）。
-		DMSE 啟用時由 DMSE 自己載入這些內容，本模組什麼都不載入，不會重複。
-		1.7/Standalone 只在 DMSE 未啟用時載入：上述內容與其依賴的 DMSE 基礎 def 的複本（由 DMSE 的
-		.source/Tools/sync_early_standalone.py 產生，勿手改），加上手寫的 Patches/EarlyWarfare_WithoutDMSE.xml（研究門檻、只有 DMSE 才有的導彈等）。
-		1.7/Standalone/CE（CE 啟用且 DMSE 未啟用）：對應的 CE 彈藥、翻譯與補丁，同樣由工具產生。
+		本模組以獨立運行為前提：前置只有 Core 與 FFF（Fortified Features Framework），不需要任何 DLC、DMS 本體或 DMSE。
+		內容：聲學鏡、老式火控雷達、旋轉發射架、Flak 43、重迫擊砲、V1、萊茵女兒、研究「早期預警與人工火控」與舊式導彈陣地。
+		這些內容 2026-11-29 也移回了 DMSE（defName 相同）。DMSE 啟用時由 DMSE 提供，本模組什麼都不載入，避免重複。
+		1.7/Standalone：DMSE 未啟用時載入的本模組內容（手寫維護，只引用 Core、FFF 與本模組的 Def；DLC 物件一律加 MayRequire）。
+		1.7/Standalone/CE：CE 啟用且 DMSE 未啟用時的 CE 彈藥、翻譯與補丁。
 
-		All content of this mod lives in DMSE. With DMSE active, DMSE loads it and this mod loads nothing, so nothing is duplicated.
-		1.7/Standalone loads only without DMSE: generated copies of that content and of the DMSE defs it needs, plus hand-written
-		patches for the DMSE-less setup. 1.7/Standalone/CE adds the matching Combat Extended files.
+		Standalone by design: requires only Core and FFF (no DLC, no DMS core, no DMSE).
+		The same content (same defNames) also ships in DMSE; with DMSE active this mod loads nothing, so nothing is duplicated.
+		1.7/Standalone holds this mod's content, loaded without DMSE; 1.7/Standalone/CE adds the Combat Extended files.
 	-->
 	<v1.7>
 		<li>1.7</li>

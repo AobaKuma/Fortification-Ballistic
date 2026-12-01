@@ -1,9 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
-  <!-- Mirrored from DMSE 1.7/Defs/ThingDefs_Buildings/DMSE_BallisticRack.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand.
-       Loaded only when DMSE is not active (see LoadFolders.xml).
-       由 DMSE 的 .source/Tools/sync_early_standalone.py 自 1.7/Defs/ThingDefs_Buildings/DMSE_BallisticRack.xml 複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+  <!-- Fortification - Ballistic 獨立運行內容：只依賴 Core 與 FFF，DMSE 未啟用時載入（見 LoadFolders.xml）；defName 與 DMSE 相同，DMSE 啟用時改由 DMSE 提供。 Standalone content: depends only on Core and FFF; loaded when DMSE is not active. -->
 
   <!-- ==================== 塔式發射架（2x2 垂直發射，老資歷）====================
        與 3x3 戰略導彈發射井同樣是「無物品型態、就地裝配」的彈道平台：
@@ -42,8 +40,7 @@
     <!-- 發射架本身不帶彈體：建造完畢是空架，裝配完成後才畫出直立彈體。 -->
     <costList>
       <Steel>280</Steel>
-      <ComponentIndustrial>8</ComponentIndustrial>
-      <ComponentStamped>6</ComponentStamped>
+      <ComponentIndustrial>11</ComponentIndustrial>
     </costList>
     <comps>
       <!-- 待機功耗：架體液壓與溫控，較發射井低。 -->
@@ -59,8 +56,8 @@
       </li>
       <!-- 發射控制：在世界地圖選靶並點火；離場/落點 skyfaller 與發射井共用。 -->
       <li Class="Fortified.CompProperties_BallisticLauncher">
-        <skyfaller>DMSE_Launch_AdvancedBallistic</skyfaller>
-        <skyfallerIncoming>DMSE_Incoming_AdvancedBallisticMissile</skyfallerIncoming>
+        <skyfaller>DMSE_Launch_LegacyBallistic</skyfaller>
+        <skyfallerIncoming>DMSE_Incoming_LegacyBallisticMissile</skyfallerIncoming>
         <worldObjectDef>DMSE_WorldObject_BallisticMissile</worldObjectDef>
         <launchCooldownTicks>2400</launchCooldownTicks>
         <launchForwardCells>0</launchForwardCells>
@@ -72,7 +69,7 @@
         <igniteChance>0.8</igniteChance>
         <stunTicks>60</stunTicks>
         <affectsBuildings>false</affectsBuildings>
-        <effecter>DMS_LaunchDust_Recoilless</effecter>
+        <effecter>FFF_LaunchDust_Recoilless</effecter>
       </li>
       <!-- 架上彈體渲染：桁架（overlay）永遠畫在底座之上；已裝配完成時，直立彈體疊在桁架中央 -->
       <li Class="Fortified.CompProperties_MissileBodyRenderer">
@@ -90,7 +87,7 @@
       <li>Fortified.ITab_MissileAssembly</li>
     </inspectorTabs>
     <researchPrerequisites>
-      <li>DMSE_LoiteringMunitions</li>
+      <li>DMSE_RadarBasis</li>
     </researchPrerequisites>
   </ThingDef>
 

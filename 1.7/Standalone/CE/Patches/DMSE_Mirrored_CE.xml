@@ -1,8 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Patch>
 
-	<!-- Mirrored from DMSE 1.7/CE/Patches by .source/Tools/sync_early_standalone.py. Do not edit by hand.
-	     Loaded only when Combat Extended is active and DMSE is not. -->
+	<!-- Fortification - Ballistic 獨立運行內容：只依賴 Core 與 FFF，DMSE 未啟用時載入（見 LoadFolders.xml）；defName 與 DMSE 相同，DMSE 啟用時改由 DMSE 提供。 Standalone content: depends only on Core and FFF; loaded when DMSE is not active. -->
 	<Operation Class="PatchOperationSequence">
 		<operations>
 			<!-- 反艦巡飛彈（Harop 級）：約 23 kg 戰鬥部，炸藥估約 10 kg。穿甲 48×√10=152；彈片 20×√13≈72 -->

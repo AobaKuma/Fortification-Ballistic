@@ -1,9 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
-  <!-- Mirrored from DMSE 1.7/Defs/Missile/DMSE_MissileGenerationBodies.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand.
-       Loaded only when DMSE is not active (see LoadFolders.xml).
-       由 DMSE 的 .source/Tools/sync_early_standalone.py 自 1.7/Defs/Missile/DMSE_MissileGenerationBodies.xml 複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+  <!-- Fortification - Ballistic 獨立運行內容：只依賴 Core 與 FFF，DMSE 未啟用時載入（見 LoadFolders.xml）；defName 與 DMSE 相同，DMSE 啟用時改由 DMSE 提供。 Standalone content: depends only on Core and FFF; loaded when DMSE is not active. -->
 
   <!-- ══════════════════════════════════════════════════════════════
        一、老式彈道導彈（V2）— 彈道階，塔式發射架／戰略導彈發射井內直接裝配
@@ -36,9 +34,9 @@
     <rangePerFuelImpulse>0.4398</rangePerFuelImpulse>
     <!-- 裝配工作量：零件少、工藝粗，遠低於現役（3600） -->
     <assembleWorkAmount>1800</assembleWorkAmount>
-    <!-- 基本導彈工程解鎖的塔式發射架預設彈體（V2） -->
+    <!-- 早期預警與人工火控解鎖的塔式發射架預設彈體（V2） -->
     <researchPrerequisites>
-      <li>DMSE_LoiteringMunitions</li>
+      <li>DMSE_RadarBasis</li>
     </researchPrerequisites>
     <incomingSkyfaller>DMSE_Incoming_LegacyBallisticMissile</incomingSkyfaller>
     <launchProjectile>DMSE_Launch_LegacyBallistic</launchProjectile>

@@ -1,19 +1,20 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<!-- Mirrored from DMSE 1.7/Defs/ResearchProject_Early.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand; loaded only when DMSE is not active. 由 DMSE 的同步工具複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+<!-- Fortification - Ballistic 獨立運行內容：只依賴 Core 與 FFF，DMSE 未啟用時載入（見 LoadFolders.xml）；defName 與 DMSE 相同，DMSE 啟用時改由 DMSE 提供。 Standalone content: depends only on Core and FFF; loaded when DMSE is not active. -->
 <Defs>
 
-  <!-- 早期預警與人工火控：低功率、低通道的類比防空路徑。 -->
-  <ResearchProjectDef ParentName="DMS_BaseTech">
+  <!-- 早期預警與人工火控：低功率、低通道的類比防空路徑。原版科技樹（Main 分頁），接在機械加工之後；x=6 已用到 y=4.8，5.5 在原版與所有 DLC 都是空位。 -->
+  <ResearchProjectDef>
     <defName>DMSE_RadarBasis</defName>
     <label>early warning and manual fire control</label>
     <description>Unlocks the passive acoustic warning mirror, the manually operated one-channel fire-control radar, the early rotary rail, and legacy flak gun. These low-power systems provide short-range warning and limited interception before an active radar network is available.</description>
     <baseCost>1000</baseCost>
-    <requiredResearchBuilding Inherit="False" />
+    <techLevel>Industrial</techLevel>
+    <tab>Main</tab>
     <prerequisites>
-      <li>DMS_UAVBasis</li>
+      <li>Machining</li>
     </prerequisites>
-    <researchViewX>1.00</researchViewX>
-    <researchViewY>0.40</researchViewY>
+    <researchViewX>6.00</researchViewX>
+    <researchViewY>5.50</researchViewY>
   </ResearchProjectDef>
 
 </Defs>

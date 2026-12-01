@@ -1,9 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
-  <!-- Mirrored from DMSE 1.7/Defs/Missile/DMSE_BallisticMissile.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand.
-       Loaded only when DMSE is not active (see LoadFolders.xml).
-       由 DMSE 的 .source/Tools/sync_early_standalone.py 自 1.7/Defs/Missile/DMSE_BallisticMissile.xml 複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+  <!-- Fortification - Ballistic 獨立運行內容：只依賴 Core 與 FFF，DMSE 未啟用時載入（見 LoadFolders.xml）；defName 與 DMSE 相同，DMSE 啟用時改由 DMSE 提供。 Standalone content: depends only on Core and FFF; loaded when DMSE is not active. -->
 
   <!-- 空爆戰鬥部：額外 floor(N/5)=1 次攔截擲骰 + N 半徑地面爆炸（用於反彈道攔截）。 -->
   <Fortified.MissilePartDef>
@@ -12,14 +10,14 @@
     <designWord>Airburst</designWord>
     <description>A warhead that detonates above the target to spread fragments over a wide area. Fitted to an interceptor, it can affect several targets at once.</description>
     <category>Warhead</category>
-    <compatibleBodies><li>DMSE_MissileBody_AdvancedBallistic</li><li>DMSE_MissileBody_LegacyBallistic</li></compatibleBodies>
+    <compatibleBodies><li>DMSE_MissileBody_LegacyBallistic</li></compatibleBodies>
     <warheadEffect Class="Fortified.WarheadEffect_Airburst">
       <groundDamageAmount>120</groundDamageAmount>
     </warheadEffect>
     <costList>
       <Steel>60</Steel>
       <Chemfuel>60</Chemfuel>
-      <DMSE_TantastenAlloy>10</DMSE_TantastenAlloy>
+      <Plasteel>10</Plasteel>
     </costList>
   </Fortified.MissilePartDef>
 
@@ -29,7 +27,7 @@
     <designWord>Bomblet</designWord>
     <description>A warhead that scatters many small fragmentation bomblets. Each bomblet falls on its own, spreading the blasts across the whole area.</description>
     <category>Warhead</category>
-    <compatibleBodies><li>DMSE_MissileBody_AdvancedBallistic</li><li>DMSE_MissileBody_LegacyBallistic</li></compatibleBodies>
+    <compatibleBodies><li>DMSE_MissileBody_LegacyBallistic</li></compatibleBodies>
     <warheadEffect Class="Fortified.WarheadEffect_ClusterBomblets">
       <projectile>DMSE_Bullet_AirburstFrag</projectile>
       <clusterBurstCount>6</clusterBurstCount>
@@ -40,10 +38,10 @@
     <costList>
       <Steel>60</Steel>
       <Chemfuel>40</Chemfuel>
-      <DMSE_TantastenAlloy>10</DMSE_TantastenAlloy>
+      <Plasteel>10</Plasteel>
     </costList>
     <researchPrerequisites>
-      <li>DMSE_LoiteringMunitions</li>
+      <li>DMSE_RadarBasis</li>
     </researchPrerequisites>
   </Fortified.MissilePartDef>
 
@@ -54,12 +52,12 @@
     <designWord>Tungsten</designWord>
     <description>A dense tungsten rod that punches through thick rock roofs before detonating, ideal against underground bunkers.</description>
     <category>Warhead</category>
-    <compatibleBodies><li>DMSE_MissileBody_AdvancedBallistic</li><li>DMSE_MissileBody_LegacyBallistic</li></compatibleBodies>
+    <compatibleBodies><li>DMSE_MissileBody_LegacyBallistic</li></compatibleBodies>
     <warheadEffect Class="Fortified.WarheadEffect_TungstenPenetrator">
       <damageAmount>200</damageAmount>
     </warheadEffect>
     <costList>
-      <DMSE_TantastenAlloy>40</DMSE_TantastenAlloy>
+      <Plasteel>40</Plasteel>
       <Steel>30</Steel>
     </costList>
   </Fortified.MissilePartDef>
@@ -71,7 +69,7 @@
     <designWord>Inertial</designWord>
     <description>Basic inertial guidance that does little more than make sure the missile lands somewhere in the area. Impacts scatter around the center of the target map.</description>
     <category>Guidance</category>
-    <compatibleBodies><li>DMSE_MissileBody_AdvancedBallistic</li><li>DMSE_MissileBody_LegacyBallistic</li></compatibleBodies>
+    <compatibleBodies><li>DMSE_MissileBody_LegacyBallistic</li></compatibleBodies>
     <guidanceType Class="Fortified.GuidanceType_Inertial" />
     <scatterOffset>0</scatterOffset>
   </Fortified.MissilePartDef>
@@ -83,7 +81,7 @@
     <description>No secondary charge. The warhead does all the work.</description>
     <category>Payload</category>
     <omitFromDesignName>true</omitFromDesignName>
-    <compatibleBodies><li>DMSE_MissileBody_AdvancedBallistic</li><li>DMSE_MissileBody_LegacyBallistic</li></compatibleBodies>
+    <compatibleBodies><li>DMSE_MissileBody_LegacyBallistic</li></compatibleBodies>
     <payloadEffect Class="Fortified.PayloadEffect_None" />
   </Fortified.MissilePartDef>
 
@@ -95,7 +93,7 @@
     <designWord>Cluster</designWord>
     <description>A dispenser that opens high over the target and releases dozens of dual-purpose bomblets. Each one falls on its own and detonates where it lands, blanketing a wide area. Bomblets punch through thin roofs but are stopped by thick rock.</description>
     <category>Payload</category>
-    <compatibleBodies><li>DMSE_MissileBody_AdvancedBallistic</li><li>DMSE_MissileBody_LegacyBallistic</li></compatibleBodies>
+    <compatibleBodies><li>DMSE_MissileBody_LegacyBallistic</li></compatibleBodies>
     <payloadEffect Class="Fortified.PayloadEffect_ClusterBomblets">
       <projectile>DMSE_Bullet_ClusterBomblet</projectile>
       <clusterBurstCount>12</clusterBurstCount>
@@ -117,7 +115,7 @@
     <designWord>Bunker</designWord>
     <description>A hardened penetrator charge with a delayed fuze. It bores through thick rock roofs and detonates inside, wrecking nearby structures.\n\nWithout this or a penetrator warhead, a missile that hits a mountain detonates on the rock surface, and its seeker ignores targets under thick roofs.</description>
     <category>Payload</category>
-    <compatibleBodies><li>DMSE_MissileBody_AdvancedBallistic</li><li>DMSE_MissileBody_LegacyBallistic</li></compatibleBodies>
+    <compatibleBodies><li>DMSE_MissileBody_LegacyBallistic</li></compatibleBodies>
     <payloadEffect Class="Fortified.PayloadEffect_BunkerBuster">
       <damageAmount>220</damageAmount>
       <structureDamage>500</structureDamage>

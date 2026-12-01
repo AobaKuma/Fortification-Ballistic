@@ -1,11 +1,9 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
-  <!-- Mirrored from DMSE 1.7/Defs/ThingDefs_Buildings/DMSE_MissileRack.xml by DMSE .source/Tools/sync_early_standalone.py. Do not edit by hand.
-       Loaded only when DMSE is not active (see LoadFolders.xml).
-       由 DMSE 的 .source/Tools/sync_early_standalone.py 自 1.7/Defs/ThingDefs_Buildings/DMSE_MissileRack.xml 複製，請勿手改；只在 DMSE 未啟用時載入。 -->
+  <!-- Fortification - Ballistic 獨立運行內容：只依賴 Core 與 FFF，DMSE 未啟用時載入（見 LoadFolders.xml）；defName 與 DMSE 相同，DMSE 啟用時改由 DMSE 提供。 Standalone content: depends only on Core and FFF; loaded when DMSE is not active. -->
 
-  <!-- 三種導彈儲存架共用的下拉選單（砲塔、自動工作台則併入 DMS 本體的 DMS_Turrets、DMS_Autofacturers） -->
+  <!-- 三種導彈儲存架共用的下拉選單 -->
   <DesignatorDropdownGroupDef>
     <defName>DMSE_MissileRacks</defName>
     <label>missile racks</label>
@@ -52,10 +50,7 @@
       <fixedStorageSettings>
         <filter>
           <thingDefs>
-            <li>DMSE_Missile_Termite</li>
             <li>DMSE_Missile_LegacyLoiter</li>
-            <li>DMSE_Missile_Shahed</li>
-            <li>DMSE_Missile_Sabre</li>
             <li>DMSE_Missile_Rheintochter</li>
           </thingDefs>
         </filter>
@@ -64,10 +59,7 @@
         <priority>Important</priority>
         <filter>
           <thingDefs>
-            <li>DMSE_Missile_Termite</li>
             <li>DMSE_Missile_LegacyLoiter</li>
-            <li>DMSE_Missile_Shahed</li>
-            <li>DMSE_Missile_Sabre</li>
             <li>DMSE_Missile_Rheintochter</li>
           </thingDefs>
         </filter>
@@ -105,7 +97,7 @@
       <li>Fortified.ITab_MissileInventory</li>
     </inspectorTabs>
     <researchPrerequisites>
-      <li>DMSE_LoiteringMunitions</li>
+      <li>DMSE_RadarBasis</li>
     </researchPrerequisites>
   </ThingDef>
 
