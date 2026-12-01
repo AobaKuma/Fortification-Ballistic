@@ -7,14 +7,17 @@
 		這些內容 2026-11-29 也移回了 DMSE（defName 相同）。DMSE 啟用時由 DMSE 提供，本模組什麼都不載入，避免重複。
 		1.7/Standalone：DMSE 未啟用時載入的本模組內容（手寫維護，只引用 Core、FFF 與本模組的 Def；DLC 物件一律加 MayRequire）。
 		1.7/Standalone/CE：CE 啟用且 DMSE 未啟用時的 CE 彈藥、翻譯與補丁。
+		1.7/NuclearDawn：Nuclear Dawn 啟用時的相容補丁（V2 可裝核彈頭），DMSE 有沒有啟用都載入（V2 彈體由本模組或 DMSE 提供，defName 相同）；CE 部分在資料夾內以 PatchOperationFindMod 判斷。
 
 		Standalone by design: requires only Core and FFF (no DLC, no DMS core, no DMSE).
 		The same content (same defNames) also ships in DMSE; with DMSE active this mod loads nothing, so nothing is duplicated.
 		1.7/Standalone holds this mod's content, loaded without DMSE; 1.7/Standalone/CE adds the Combat Extended files.
+		1.7/NuclearDawn is the Nuclear Dawn compatibility patch (nuclear warhead for the V2), loaded with or without DMSE.
 	-->
 	<v1.7>
 		<li>1.7</li>
 		<li IfModNotActive="Aoba.DeadManSwitch.Expedition,Aoba.DeadManSwitch.Expedition_steam">1.7/Standalone</li>
 		<li IfModActive="CETeam.CombatExtended,CETeam.CombatExtended_steam" IfModNotActive="Aoba.DeadManSwitch.Expedition,Aoba.DeadManSwitch.Expedition_steam">1.7/Standalone/CE</li>
+		<li IfModActive="Aoba.Fortress.Industrial.NuclearDawn,Aoba.Fortress.Industrial.NuclearDawn_steam">1.7/NuclearDawn</li>
 	</v1.7>
 </loadFolders>

@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+	<!-- Nuclear Dawn 相容補丁的 CE 部分：只在 Combat Extended 啟用時套用。
+	     V2 的主彈體爆炸在 CE 下會丟出彈體設定的破片；核彈頭以爆震為主，比照 DMSE 的核彈酬載把破片縮到 0.25 倍。
+	     CE part of the Nuclear Dawn patch: scales the V2's fragments down to 0.25 for the nuclear warhead, like DMSE's nuclear payload. -->
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Combat Extended</li>
+		</mods>
+		<match Class="PatchOperationAddModExtension">
+			<xpath>Defs/Fortified.MissilePartDef[defName="FB_LegacyBallistic_Warhead_NuclearDawn"]</xpath>
+			<value>
+				<li Class="FortifiedCE.ModExtension_CEExplosion">
+					<fragmentScale>0.25</fragmentScale>
+				</li>
+			</value>
+		</match>
+	</Operation>
+
+</Patch>
