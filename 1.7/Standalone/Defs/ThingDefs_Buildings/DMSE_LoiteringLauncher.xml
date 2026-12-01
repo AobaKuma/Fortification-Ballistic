@@ -146,7 +146,7 @@
         <skyfaller>DMSE_Launch_Loiter</skyfaller>
         <skyfallerIncoming>DMSE_Incoming_Loiter</skyfallerIncoming>
         <worldObjectDef>DMSE_WorldObject_Loiter</worldObjectDef>
-        <missileBody>DMSE_MissileBody_Loiter</missileBody>
+        <missileBody>DMSE_MissileBody_LegacyLoiter</missileBody>
         <launchCooldownTicks>600</launchCooldownTicks>
         <launchForwardCells>2</launchForwardCells>
       </li>

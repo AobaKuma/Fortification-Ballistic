@@ -34,7 +34,7 @@
             <li>1</li>
           </countByTier>
           <radius>0~25</radius>
-          <randomRotation>false</randomRotation>
+          <randomRotation>true</randomRotation>
         </li>
         <li>
           <label>fire control post</label>
@@ -44,7 +44,7 @@
           <countByTier>
             <li>1</li>
             <li>1</li>
-            <li>1</li>
+            <li>2</li>
             <li>2</li>
           </countByTier>
           <radius>16~30</radius>
@@ -64,7 +64,7 @@
             <li>1~2</li>
             <li>2</li>
             <li>2~3</li>
-            <li>3</li>
+            <li>4</li>
           </countByTier>
           <radius>24~48</radius>
           <spacing>6</spacing>
@@ -93,7 +93,7 @@
             <li>0</li>
             <li>1</li>
             <li>1~2</li>
-            <li>2</li>
+            <li>3</li>
           </countByTier>
           <radius>18~46</radius>
           <spacing>6</spacing>
@@ -127,12 +127,12 @@
       <maxCrew>12</maxCrew>
       <crewByTier>
         <li>3~5</li>
-        <li>4~7</li>
-        <li>6~9</li>
-        <li>8~12</li>
+        <li>5~9</li>
+        <li>9~12</li>
+        <li>12~15</li>
       </crewByTier>
       <gunnerFraction>0.4</gunnerFraction>
-      <spawnRadius>16</spawnRadius>
+      <spawnRadius>24</spawnRadius>
     </genStep>
   </GenStepDef>
 
@@ -185,7 +185,7 @@
         </missileFireIntervalDays>
         <missilesPerSalvo>
           <min>1</min>
-          <max>1</max>
+          <max>2</max>
         </missilesPerSalvo>
         <!-- 舊式陣地只會多射，不換彈種：目標防空 E 越高最多齊射到 2 枚。 -->
         <adaptiveSalvo>
@@ -291,7 +291,7 @@
         <worldObjectDef>DMSE_EarlyLaunchSite</worldObjectDef>
         <sitePartDef>DMSE_EarlyLaunchSitePart</sitePartDef>
         <distance>6~12</distance>
-        <maxActiveSites>1</maxActiveSites>
+        <maxActiveSites>3</maxActiveSites>
         <threatPoints>300~2000</threatPoints>
         <spawnedLetterKey>DMSE.EarlyLaunchSite.SpawnedLetter</spawnedLetterKey>
         <requiredResearch>DMSE_RadarBasis</requiredResearch>

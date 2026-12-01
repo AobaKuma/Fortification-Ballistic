@@ -9,7 +9,7 @@
   <!-- DMSE_MissileIncomingProjectileBase：移到 FFF（2026-11-27），這裡只留別名讓既有子 Def 與其他模組的引用不用改。 -->
   <ThingDef Name="DMSE_MissileIncomingProjectileBase" ParentName="FFF_MissileIncomingProjectileBase" Abstract="True" />
 
-  <!-- DMSE_MissileBody_Loiter: copy of DMSE_SkyFaller_Loiter -->
+  <!-- DMSE_Launch_Loiter: copy of DMSE_SkyFaller_Loiter -->
   <ThingDef ParentName="DMSE_MissileLaunchProjectileBase">
     <defName>DMSE_Launch_Loiter</defName>
     <label>loitering munition (launching)</label>
