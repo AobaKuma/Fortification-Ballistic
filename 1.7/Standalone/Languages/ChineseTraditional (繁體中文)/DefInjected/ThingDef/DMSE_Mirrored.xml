@@ -3,7 +3,7 @@
 
   <!-- Fortification - Ballistic 獨立運行內容：只依賴 Core 與 FFF，DMSE 未啟用時載入（見 LoadFolders.xml）；defName 與 DMSE 相同，DMSE 啟用時改由 DMSE 提供。 Standalone content: depends only on Core and FFF; loaded when DMSE is not active. -->
   <DMSE_Building_BallisticRack.label>塔式發射架</DMSE_Building_BallisticRack.label>
-  <DMSE_Building_BallisticRack.description>一座以桁架撐起彈道導彈的開放式發射塔，造價便宜但沒有導焰槽，因此發射時會點燃附近的可燃物。\n\n導彈直接在發射塔上裝配。\n\n無法建造在逆重船上。</DMSE_Building_BallisticRack.description>
+  <DMSE_Building_BallisticRack.description>一座以桁架撐起彈道導彈的開放式發射塔，造價便宜但沒有導焰槽，因此發射時會點燃附近的可燃物。\n\n導彈直接在發射塔上裝配。\n\n裝有彈藥時若嚴重受損會殉爆。\n\n無法建造在逆重船上。</DMSE_Building_BallisticRack.description>
   <!-- EN: small field frame -->
   <DMSE_FieldStructure_SmallFrame.label>野戰構架（小型）</DMSE_FieldStructure_SmallFrame.label>
   <!-- EN: A decorative frame for field structures. -->
@@ -16,11 +16,11 @@
   <DMSE_Bullet_AirburstFrag.label>空爆破片子彈藥</DMSE_Bullet_AirburstFrag.label>
   <DMSE_Incoming_Loiter.label>遊蕩彈藥（來襲）</DMSE_Incoming_Loiter.label>
   <DMSE_Building_LoiteringLauncher.label>軌道發射架</DMSE_Building_LoiteringLauncher.label>
-  <DMSE_Building_LoiteringLauncher.description>一條簡易傾斜發射軌，不需要電力但本身也並不堅固。\n\n打擊用巡飛彈能夠超視距攻擊本地圖以外的目標；攔截用巡飛彈則由火控網自動發射。</DMSE_Building_LoiteringLauncher.description>
+  <DMSE_Building_LoiteringLauncher.description>一條簡易傾斜發射軌，不需要電力但本身也並不堅固。\n\n打擊用巡飛彈能夠超視距攻擊本地圖以外的目標；攔截用巡飛彈則由火控網自動發射。裝有彈藥時若嚴重受損會殉爆。</DMSE_Building_LoiteringLauncher.description>
   <DMSE_Launch_Loiter.label>遊蕩彈藥（升空）</DMSE_Launch_Loiter.label>
   <DMSE_Launch_LegacyInterceptor.label>老式攔截巡飛彈（升空）</DMSE_Launch_LegacyInterceptor.label>
   <DMSE_LoiteringRack.label>遊蕩彈藥儲存架</DMSE_LoiteringRack.label>
-  <DMSE_LoiteringRack.description>一座存放巡飛彈的架子。存放其中的巡飛彈不會劣化。</DMSE_LoiteringRack.description>
+  <DMSE_LoiteringRack.description>一座存放巡飛彈的架子。存放其中的巡飛彈不會劣化。裝有彈藥時若嚴重受損會殉爆。</DMSE_LoiteringRack.description>
   <!-- EN: dual-purpose bomblet -->
   <DMSE_Bullet_ClusterBomblet.label>雙用途子炸彈</DMSE_Bullet_ClusterBomblet.label>
   <DMSE_Incoming_LegacyBallisticMissile.label>老式彈道導彈（來襲）</DMSE_Incoming_LegacyBallisticMissile.label>

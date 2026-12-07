@@ -3,7 +3,7 @@
 
   <!-- Fortification - Ballistic 獨立運行內容：只依賴 Core 與 FFF，DMSE 未啟用時載入（見 LoadFolders.xml）；defName 與 DMSE 相同，DMSE 啟用時改由 DMSE 提供。 Standalone content: depends only on Core and FFF; loaded when DMSE is not active. -->
   <DMSE_Building_BallisticRack.label>塔式发射架</DMSE_Building_BallisticRack.label>
-  <DMSE_Building_BallisticRack.description>一座以桁架撑起弹道导弹的开放式发射塔，造价便宜但没有导焰槽，因此发射时会点燃附近的可燃物。\n\n导弹直接在发射塔上装配。\n\n无法建造在逆重船上。</DMSE_Building_BallisticRack.description>
+  <DMSE_Building_BallisticRack.description>一座以桁架撑起弹道导弹的开放式发射塔，造价便宜但没有导焰槽，因此发射时会点燃附近的可燃物。\n\n导弹直接在发射塔上装配。\n\n装有弹药时若严重受损会殉爆。\n\n无法建造在逆重船上。</DMSE_Building_BallisticRack.description>
   <!-- EN: small field frame -->
   <DMSE_FieldStructure_SmallFrame.label>野战构架（小型）</DMSE_FieldStructure_SmallFrame.label>
   <!-- EN: A decorative frame for field structures. -->
@@ -14,11 +14,11 @@
   <DMSE_FieldStructure_MediumFrame.description>用于野战结构的装饰框架。</DMSE_FieldStructure_MediumFrame.description>
   <DMSE_Incoming_Loiter.label>巡飞弹（来袭）</DMSE_Incoming_Loiter.label>
   <DMSE_Building_LoiteringLauncher.label>轨道发射架</DMSE_Building_LoiteringLauncher.label>
-  <DMSE_Building_LoiteringLauncher.description>一条简易倾斜发射轨，不需要电力，但本身也并不坚固。\n\n打击用巡飞弹能够超视距攻击本地图以外的目标；拦截用巡飞弹则由火控网自动发射。</DMSE_Building_LoiteringLauncher.description>
+  <DMSE_Building_LoiteringLauncher.description>一条简易倾斜发射轨，不需要电力，但本身也并不坚固。\n\n打击用巡飞弹能够超视距攻击本地图以外的目标；拦截用巡飞弹则由火控网自动发射。装有弹药时若严重受损会殉爆。</DMSE_Building_LoiteringLauncher.description>
   <DMSE_Launch_Loiter.label>巡飞弹（升空）</DMSE_Launch_Loiter.label>
   <DMSE_Launch_LegacyInterceptor.label>老式拦截巡飞弹（升空）</DMSE_Launch_LegacyInterceptor.label>
   <DMSE_LoiteringRack.label>巡飞弹储存架</DMSE_LoiteringRack.label>
-  <DMSE_LoiteringRack.description>一座存放巡飞弹的架子。存放其中的巡飞弹不会劣化。</DMSE_LoiteringRack.description>
+  <DMSE_LoiteringRack.description>一座存放巡飞弹的架子。存放其中的巡飞弹不会劣化。装有弹药时若严重受损会殉爆。</DMSE_LoiteringRack.description>
   <!-- EN: dual-purpose bomblet -->
   <DMSE_Bullet_ClusterBomblet.label>双用途子炸弹</DMSE_Bullet_ClusterBomblet.label>
   <DMSE_Incoming_LegacyBallisticMissile.label>老式弹道导弹（来袭）</DMSE_Incoming_LegacyBallisticMissile.label>
