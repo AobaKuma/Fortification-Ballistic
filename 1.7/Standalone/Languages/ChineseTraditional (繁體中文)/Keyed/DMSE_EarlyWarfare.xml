@@ -2,6 +2,6 @@
 <!-- Fortification - Ballistic 獨立運行內容：只依賴 Core 與 FFF，DMSE 未啟用時載入（見 LoadFolders.xml）；defName 與 DMSE 相同，DMSE 啟用時改由 DMSE 提供。 Standalone content: depends only on Core and FFF; loaded when DMSE is not active. -->
 <LanguageData>
 
-  <DMSE.EarlyLaunchSite.SpawnedLetter>{0}在{1}的{2}方 {3} 格處架設了一處舊式導彈陣地。它緩慢的脈衝噴射巡飛彈能打擊你的殖民地，陣地本身沒有攔截彈。\n\n摧毀火控雷達即可瓦解此陣地。</DMSE.EarlyLaunchSite.SpawnedLetter>
+  <DMSE.EarlyLaunchSite.SpawnedLetter>{0}在{1}的{2}方 {3} 格處架設了一處舊式導彈陣地。它緩慢的脈衝噴射巡飛彈能打擊你的殖民地，陣地本身也配有少量老式攔截巡飛彈，能攔截來襲的導彈與運輸艙。\n\n摧毀火控雷達即可瓦解此陣地。</DMSE.EarlyLaunchSite.SpawnedLetter>
 
 </LanguageData>

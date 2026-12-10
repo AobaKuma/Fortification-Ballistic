@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- Fortification - Ballistic 獨立運行內容：只依賴 Core 與 FFF，DMSE 未啟用時載入（見 LoadFolders.xml）；defName 與 DMSE 相同，DMSE 啟用時改由 DMSE 提供。 Standalone content: depends only on Core and FFF; loaded when DMSE is not active. -->
+  <!-- Fortification - Ballistic 独立运行内容：只依赖 Core 与 FFF，DMSE 未启用时加载（见 LoadFolders.xml）；defName 与 DMSE 相同，DMSE 启用时改由 DMSE 提供。 Standalone content: depends only on Core and FFF; loaded when DMSE is not active. -->
   <DMSE_Namer_LegacyBallistic.designator>V2</DMSE_Namer_LegacyBallistic.designator>
 
 </LanguageData>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<!--
+		佔位補丁：什麼都不做。
+		DMSE 啟用時本模組只載入 1.7 根資料夾（Standalone 不載入），沒有任何內容，
+		遊戲會報「Mod ... did not load any content」。只要載入任一個 Patch Operation
+		（ModContentPack.loadedAnyPatches = true）就不會再報這條。
+
+		Placeholder patch that does nothing. With DMSE active only the 1.7 root folder
+		loads and it is otherwise empty, which makes the game log
+		"did not load any content". Loading any patch operation suppresses that.
+	-->
+	<Operation Class="PatchOperationSequence">
+		<success>Always</success>
+		<operations />
+	</Operation>
+</Patch>

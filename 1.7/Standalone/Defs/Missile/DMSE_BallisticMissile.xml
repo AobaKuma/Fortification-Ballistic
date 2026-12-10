@@ -8,7 +8,7 @@
     <defName>DMSE_Ballistic_Warhead_Airburst</defName>
     <label>airburst warhead</label>
     <designWord>Airburst</designWord>
-    <description>A warhead that detonates above the target to spread fragments over a wide area. Fitted to an interceptor, it can affect several targets at once.</description>
+    <description>A warhead that detonates above the target and showers fragments over a wide area. Fitted to an air-defense interceptor, it can affect several targets at once.</description>
     <category>Warhead</category>
     <compatibleBodies><li>DMSE_MissileBody_LegacyBallistic</li></compatibleBodies>
     <warheadEffect Class="Fortified.WarheadEffect_Airburst">
@@ -55,9 +55,9 @@
   <!-- 鎢芯穿甲：貫穿厚岩頂、2 格爆炸，用於打擊地下設施。 -->
   <Fortified.MissilePartDef>
     <defName>DMSE_Ballistic_Warhead_TungstenPenetrator</defName>
-    <label>tungsten penetrator</label>
+    <label>tungsten penetrator warhead</label>
     <designWord>Tungsten</designWord>
-    <description>A dense tungsten rod that punches through thick rock roofs before detonating, ideal against underground bunkers.</description>
+    <description>A dense tungsten rod that punches through thick rock roofs before detonating. Ideal against underground bunkers and fortifications.</description>
     <category>Warhead</category>
     <compatibleBodies><li>DMSE_MissileBody_LegacyBallistic</li></compatibleBodies>
     <warheadEffect Class="Fortified.WarheadEffect_TungstenPenetrator">
@@ -85,7 +85,7 @@
   <Fortified.MissilePartDef>
     <defName>DMSE_Ballistic_Payload_None</defName>
     <label>no payload</label>
-    <description>No secondary charge. The warhead does all the work.</description>
+    <description>No secondary charge.</description>
     <category>Payload</category>
     <omitFromDesignName>true</omitFromDesignName>
     <compatibleBodies><li>DMSE_MissileBody_LegacyBallistic</li></compatibleBodies>

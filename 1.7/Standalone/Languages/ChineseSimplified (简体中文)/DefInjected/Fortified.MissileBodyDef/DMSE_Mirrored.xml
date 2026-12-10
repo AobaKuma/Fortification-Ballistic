@@ -1,9 +1,9 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- Fortification - Ballistic 獨立運行內容：只依賴 Core 與 FFF，DMSE 未啟用時載入（見 LoadFolders.xml）；defName 與 DMSE 相同，DMSE 啟用時改由 DMSE 提供。 Standalone content: depends only on Core and FFF; loaded when DMSE is not active. -->
+  <!-- Fortification - Ballistic 独立运行内容：只依赖 Core 与 FFF，DMSE 未启用时加载（见 LoadFolders.xml）；defName 与 DMSE 相同，DMSE 启用时改由 DMSE 提供。 Standalone content: depends only on Core and FFF; loaded when DMSE is not active. -->
   <DMSE_MissileBody_LegacyBallistic.designWord>老式</DMSE_MissileBody_LegacyBallistic.designWord>
   <DMSE_MissileBody_LegacyBallistic.label>老式弹道导弹弹体</DMSE_MissileBody_LegacyBallistic.label>
-  <DMSE_MissileBody_LegacyBallistic.description>一种早期的液态燃料弹道火箭。准备时间长、精度极差，但在现代制导技术出现之前，就能用工业材料造出来。\n\n直接在发射塔或发射井上装配。</DMSE_MissileBody_LegacyBallistic.description>
+  <DMSE_MissileBody_LegacyBallistic.description>一种使用液态燃料的早期弹道火箭。准备时间长且精度极差，但在更先进的技术出现之前，就能用基础工业科技生产出来，因此也是殖民舰队最常销售的一种军火技术。\n\n弹体在发射塔或发射井上装配并发射。</DMSE_MissileBody_LegacyBallistic.description>
 
 </LanguageData>

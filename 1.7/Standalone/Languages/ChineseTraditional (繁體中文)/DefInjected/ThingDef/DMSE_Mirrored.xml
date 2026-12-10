@@ -16,7 +16,7 @@
   <DMSE_Bullet_AirburstFrag.label>空爆破片子彈藥</DMSE_Bullet_AirburstFrag.label>
   <DMSE_Incoming_Loiter.label>遊蕩彈藥（來襲）</DMSE_Incoming_Loiter.label>
   <DMSE_Building_LoiteringLauncher.label>軌道發射架</DMSE_Building_LoiteringLauncher.label>
-  <DMSE_Building_LoiteringLauncher.description>一條簡易傾斜發射軌，不需要電力但本身也並不堅固。\n\n打擊用巡飛彈能夠超視距攻擊本地圖以外的目標；攔截用巡飛彈則由火控網自動發射。裝有彈藥時若嚴重受損會殉爆。</DMSE_Building_LoiteringLauncher.description>
+  <DMSE_Building_LoiteringLauncher.description>一條傾斜式發射軌，不需要電力但本身也並不堅固。\n\n由於不須人員操作因此非常適合大規模發射導彈時使用，但具有更長的發射冷卻時間。裝有彈藥時若嚴重受損會殉爆。</DMSE_Building_LoiteringLauncher.description>
   <DMSE_Launch_Loiter.label>遊蕩彈藥（升空）</DMSE_Launch_Loiter.label>
   <DMSE_Launch_LegacyInterceptor.label>老式攔截巡飛彈（升空）</DMSE_Launch_LegacyInterceptor.label>
   <DMSE_LoiteringRack.label>遊蕩彈藥儲存架</DMSE_LoiteringRack.label>
@@ -26,6 +26,6 @@
   <DMSE_Incoming_LegacyBallisticMissile.label>老式彈道導彈（來襲）</DMSE_Incoming_LegacyBallisticMissile.label>
   <DMSE_Launch_LegacyBallistic.label>老式彈道導彈（升空）</DMSE_Launch_LegacyBallistic.label>
   <DMSE_StrikePlanningTable.label>打擊規劃桌</DMSE_StrikePlanningTable.label>
-  <DMSE_StrikePlanningTable.description>以標圖桌、彈道表與計算尺人工規劃協同導彈打擊。波次規劃完成後必須由殖民者在此以研究工作完成彈道計算。無需電力，但打擊波次數仍受本地圖火控雷達的空閒導引通道限制。</DMSE_StrikePlanningTable.description>
+  <DMSE_StrikePlanningTable.description>一張桌子，能夠以標圖桌、彈道表與計算尺人工規劃導彈打擊計畫。波次規劃完成後必須由殖民者在此以研究工作完成彈道計算。無需電力，但打擊波次數仍受本地圖火控雷達的空閒導引通道限制。</DMSE_StrikePlanningTable.description>
 
 </LanguageData>

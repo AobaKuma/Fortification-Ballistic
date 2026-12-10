@@ -2,6 +2,6 @@
 <!-- Fortification - Ballistic 獨立運行內容：只依賴 Core 與 FFF，DMSE 未啟用時載入（見 LoadFolders.xml）；defName 與 DMSE 相同，DMSE 啟用時改由 DMSE 提供。 Standalone content: depends only on Core and FFF; loaded when DMSE is not active. -->
 <LanguageData>
 
-  <DMSE.EarlyLaunchSite.SpawnedLetter>{0} has set up a missile position {3} tiles {2} of {1}. Its slow pulsejet loitering munitions can strike your colony, and it has no interceptors of its own.\n\nDestroy its fire-control radar to neutralize it.</DMSE.EarlyLaunchSite.SpawnedLetter>
+  <DMSE.EarlyLaunchSite.SpawnedLetter>{0} has set up a legacy missile position {3} tiles {2} of {1}. Its slow pulsejet loitering munitions can strike your colony, and the position keeps a few legacy interceptors to shoot down incoming missiles and transport pods.\n\nDestroy its fire-control radar to take it down.</DMSE.EarlyLaunchSite.SpawnedLetter>
 
 </LanguageData>

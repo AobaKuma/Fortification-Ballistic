@@ -12,7 +12,7 @@
     <expandingIconPath>UI/DMSE/TravelingMissile_Expanding_Ballistic</expandingIconPath>
     <designWord>Legacy</designWord>
     <namer>DMSE_Namer_LegacyBallistic</namer>
-    <description>An early liquid-fueled ballistic rocket. It is slow to prepare and wildly inaccurate, but it can be built from industrial materials long before modern guidance exists.\n\nAssembled directly on a launch tower or in a silo.</description>
+    <description>An early liquid-fueled ballistic rocket. It is slow to prepare and wildly inaccurate, but basic industrial technology can build it long before more advanced tech exists, which makes it one of the arms technologies colony fleets sell most often.\n\nThe body is assembled and launched on a launch tower or in a silo.</description>
     <sizeClass>Ballistic</sizeClass>
     <!-- 與現役彈道彈體相同：只能垂直發射、在發射架上直接裝配（無物品型態） -->
     <launchMode>Vertical</launchMode>

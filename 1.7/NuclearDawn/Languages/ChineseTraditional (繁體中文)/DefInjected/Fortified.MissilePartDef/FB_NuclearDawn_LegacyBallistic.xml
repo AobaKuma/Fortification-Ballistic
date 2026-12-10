@@ -4,6 +4,6 @@
   <!-- Nuclear Dawn 相容補丁：啟用 Nuclear Dawn 時載入（見 LoadFolders.xml）。 -->
   <FB_LegacyBallistic_Warhead_NuclearDawn.label>核彈頭</FB_LegacyBallistic_Warhead_NuclearDawn.label>
   <FB_LegacyBallistic_Warhead_NuclearDawn.designWord>核彈</FB_LegacyBallistic_Warhead_NuclearDawn.designWord>
-  <FB_LegacyBallistic_Warhead_NuclearDawn.description>把一顆核彈頭裝進老式彈道火箭的彈頭艙，取代原本的炸藥。威力與砲彈版完全相同：火球抹平落點，接著是電磁脈衝、燃料助燃的火海，以及讓大範圍內所有人暈眩的強光。\n\n引爆後，目標地圖可能陷入電磁脈衝、核落塵、核冬天或電磁風暴。\n\n每枚導彈消耗一顆核彈頭。</FB_LegacyBallistic_Warhead_NuclearDawn.description>
+  <FB_LegacyBallistic_Warhead_NuclearDawn.description>標準戰術核彈。\n\n引爆後目標地圖可能陷入電磁脈衝、核落塵、核冬天或電磁風暴。</FB_LegacyBallistic_Warhead_NuclearDawn.description>
 
 </LanguageData>

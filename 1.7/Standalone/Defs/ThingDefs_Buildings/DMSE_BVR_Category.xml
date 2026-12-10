@@ -7,7 +7,7 @@
   <DesignationCategoryDef>
     <defName>DMSE_BVRCategory</defName>
     <label>BVR warfare</label>
-    <description>Radars, electronic warfare, strike command, missile launchers and racks, long-range guns and terminal air defence.</description>
+    <description>Radars, strike command, launch platforms and ammo racks, long-range artillery and terminal air defense.</description>
     <order>295</order>
     <specialDesignatorClasses>
       <li>Designator_Cancel</li>

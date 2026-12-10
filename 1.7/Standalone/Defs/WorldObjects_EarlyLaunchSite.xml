@@ -151,7 +151,7 @@
 
   <WorldObjectDef>
     <defName>DMSE_EarlyLaunchSite</defName>
-    <label>crude missile position</label>
+    <label>legacy missile position</label>
     <description>A crude missile position built around acoustic mirrors, a hand-aimed fire-control radar and launch rails. It fires slow, inaccurate pulsejet loitering munitions and defends itself with a few radio-guided legacy interceptors.</description>
     <worldObjectClass>RimWorld.Planet.Site</worldObjectClass>
     <canHaveFaction>true</canHaveFaction>
@@ -251,7 +251,7 @@
 
   <SitePartDef>
     <defName>DMSE_EarlyLaunchSitePart</defName>
-    <label>crude missile position</label>
+    <label>legacy launch facility</label>
     <description>A crude missile position with acoustic mirrors, a hand-aimed fire-control radar and launch rails.</description>
     <!-- FactionCanOwn：工業等級派系，或海盜（原版海盜是太空等級）。 -->
     <workerClass>Fortified.SitePartWorker_EarlyLaunchSite</workerClass>
@@ -274,7 +274,7 @@
        世界上已有任何 NPC 導彈陣地時不觸發。 -->
   <IncidentDef>
     <defName>DMSE_EarlyLaunchSiteDeployed</defName>
-    <label>crude missile position deployed</label>
+    <label>legacy missile position deployed</label>
     <category>ThreatBig</category>
     <targetTags>
       <li>Map_PlayerHome</li>

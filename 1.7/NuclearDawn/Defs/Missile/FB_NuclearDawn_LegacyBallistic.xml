@@ -15,7 +15,7 @@
     <defName>FB_LegacyBallistic_Warhead_NuclearDawn</defName>
     <label>nuclear warhead</label>
     <designWord>Nuclear</designWord>
-    <description>A nuclear warhead fitted into the nose of a legacy ballistic rocket in place of its explosive charge. It keeps the full yield of the shell: a fireball that wipes out the impact point, an electromagnetic pulse, a fuel-fed firestorm, and a blinding flash that stuns everyone across a wide radius.\n\nThe detonation may leave the target map under an electromagnetic pulse, nuclear fallout, nuclear winter or an electromagnetic storm.\n\nEach missile uses up one nuclear warhead.</description>
+    <description>A standard tactical nuclear warhead.\n\nThe detonation may leave the target map under an electromagnetic pulse, nuclear fallout, nuclear winter or an electromagnetic storm.</description>
     <category>Warhead</category>
     <compatibleBodies>
       <li>DMSE_MissileBody_LegacyBallistic</li>

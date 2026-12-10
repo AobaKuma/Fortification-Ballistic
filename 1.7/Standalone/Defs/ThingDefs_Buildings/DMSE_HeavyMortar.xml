@@ -15,7 +15,7 @@
   <ThingDef ParentName="BaseArtilleryBuilding">
     <defName>DMSE_Turret_HeavyMortar</defName>
     <label>heavy mortar</label>
-    <description>A towed heavy mortar on a wheeled carriage. A gunner loads any mortar shell from the stockpile and the crew can also shell targets on the world map: whatever shell is loaded becomes the long-range round. Switch the stockpile filter to change shell types. While a world mission is running the tube stays on the world bearing and the crew does not engage local targets.</description>
+    <description>A heavy mortar on a wheeled carriage. The gunner hauls mortar shells from nearby stockpiles and loads them, and that round can also be fired past the horizon at a target on the world map: whatever shell is loaded is what flies the long-range shot. Change the shell storage setting to switch shell types. While a world bombardment is under way, the tube stays fixed on the world target bearing and the gunner does not engage local targets.</description>
     <thingClass>Fortified.Building_HeavyMortar</thingClass>
     <graphicData>
       <texPath>Things/Turrets/WheeledTripod</texPath>
@@ -68,7 +68,7 @@
       <li Class="CompProperties_Refuelable">
         <fuelLabel>Shots until barrel change</fuelLabel>
         <fuelGizmoLabel>Barrel durability</fuelGizmoLabel>
-        <outOfFuelMessage>Needs new reinforced barrel</outOfFuelMessage>
+        <outOfFuelMessage>Needs a new reinforced barrel</outOfFuelMessage>
         <fuelFilter><thingDefs><li>ReinforcedBarrel</li></thingDefs></fuelFilter>
         <fuelIsMortarBarrel>true</fuelIsMortarBarrel>
         <fuelCapacity>20</fuelCapacity>
@@ -101,7 +101,7 @@
   <ThingDef ParentName="BaseArtilleryWeapon">
     <defName>DMSE_Gun_HeavyMortar</defName>
     <label>heavy mortar tube</label>
-    <description>The tube of a heavy mortar. It fires whatever shell the gunner has loaded, at local targets or - through the fire-control crew - across the world map.</description>
+    <description>The tube of a heavy mortar. It fires whatever shell the gunner has loaded, and through the fire-control crew it can also strike targets on the world map.</description>
     <graphicData>
       <texPath>Things/Turrets/HeavyMortar_Gun</texPath>
       <graphicClass>Graphic_Single</graphicClass>

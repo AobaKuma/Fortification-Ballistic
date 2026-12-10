@@ -6,9 +6,9 @@
   <!-- 阿馬托炸藥：二戰式 850 公斤填充物，簡單、穩定、爆破效果好，工業材料即可便宜量產。 -->
   <Fortified.MissilePartDef>
     <defName>DMSE_LegacyBallistic_Warhead_Amatol</defName>
-    <label>Amatol warhead</label>
+    <label>high-explosive warhead</label>
     <designWord>Amatol</designWord>
-    <description>A large, simple warhead of amatol explosive, stable and cheap enough to make from industrial materials. It leaves a big hole and nothing more.</description>
+    <description>A warhead filled with amatol, stable and cheap enough to make from basic materials. It leaves a big hole and nothing more.</description>
     <category>Warhead</category>
     <compatibleBodies>
       <li>DMSE_MissileBody_LegacyBallistic</li>
@@ -28,9 +28,9 @@
   <!-- 特里亞倫炸藥：阿馬托供應不足時的替代品，加入燃燒成分，落點周圍會起火；略貴，但沒有更準。 -->
   <Fortified.MissilePartDef>
     <defName>DMSE_LegacyBallistic_Warhead_Trialen</defName>
-    <label>Trialen warhead</label>
+    <label>high-explosive incendiary warhead</label>
     <designWord>Trialen</designWord>
-    <description>A warhead of trialen explosive with an incendiary component, so the impact starts fires around the crater. Slightly more expensive than amatol.</description>
+    <description>A warhead filled with trialen and an incendiary component, so the blast starts fires around the crater. Slightly more expensive than the amatol warhead.</description>
     <category>Warhead</category>
     <compatibleBodies>
       <li>DMSE_MissileBody_LegacyBallistic</li>

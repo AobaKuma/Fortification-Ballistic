@@ -5,8 +5,8 @@
   <!-- 早期預警與人工火控：低功率、低通道的類比防空路徑。原版科技樹（Main 分頁），接在機械加工之後；x=6 已用到 y=4.8，5.5 在原版與所有 DLC 都是空位。 -->
   <ResearchProjectDef>
     <defName>DMSE_RadarBasis</defName>
-    <label>early warning and fire control</label>
-    <description>Unlocks the passive acoustic warning mirror, the manually operated one-channel fire-control radar, the early rotary rail, and legacy flak gun. These low-power systems provide short-range warning and limited interception before an active radar network is available.</description>
+    <label>early warning and manual fire control</label>
+    <description>Uses the first sounds to arrive to give early warning of incoming attacks and drop raids. Unlocks the passive acoustic radar, the early fire-control radar, the rotary launch rail and the flak gun. Colony fleets often push this technology on the native factions of colony worlds at giveaway prices, forcing those in power to start caring about basic education for commoners and keeping them fed.\n\nAfter all, a crowd of illiterates who cannot read the manual is in no position to operate this equipment.</description>
     <baseCost>1000</baseCost>
     <techLevel>Industrial</techLevel>
     <tab>Main</tab>

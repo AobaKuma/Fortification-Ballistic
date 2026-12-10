@@ -9,7 +9,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>DMSE_StrikePlanningTable</defName>
     <label>strike planning table</label>
-    <description>A plotting table with ballistic tables and slide rules for planning coordinated missile strikes by hand. Once the waves are planned, a colonist must compute the firing solutions here as research work. Needs no power, but strike waves are still limited by the free guidance channels of this map's fire-control radars.</description>
+    <description>A table for planning missile strikes by hand with a plotting board, ballistic tables and slide rules. Once the waves are planned, a colonist must compute the firing solutions here as research work. Needs no power, but the number of strike waves is still limited by the free guidance channels of this map's fire-control radars.</description>
     <graphicData>
       <texPath>Things/Building/FireMissionTable/building</texPath>
       <graphicClass>Graphic_Multi</graphicClass>

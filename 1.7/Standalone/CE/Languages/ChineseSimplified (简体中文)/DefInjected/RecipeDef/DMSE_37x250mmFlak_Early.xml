@@ -1,26 +1,26 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<!-- Fortification - Ballistic 獨立運行內容：只依賴 Core 與 FFF，DMSE 未啟用時載入（見 LoadFolders.xml）；defName 與 DMSE 相同，DMSE 啟用時改由 DMSE 提供。 Standalone content: depends only on Core and FFF; loaded when DMSE is not active. -->
+<!-- Fortification - Ballistic 独立运行内容：只依赖 Core 与 FFF，DMSE 未启用时加载（见 LoadFolders.xml）；defName 与 DMSE 相同，DMSE 启用时改由 DMSE 提供。 Standalone content: depends only on Core and FFF; loaded when DMSE is not active. -->
 <LanguageData>
 
   <!-- EN: make 37x250mmR flak cartridge (AP) x50 -->
-  <MakeDMSE_Ammo_37x250mmFlak_AP.label>制作 37x250mmR 高射炮弹（穿甲弹）x50</MakeDMSE_Ammo_37x250mmFlak_AP.label>
+  <MakeDMSE_Ammo_37x250mmFlak_AP.label>制作 37x250mmR 高射炮炮弹（穿甲弹）x50</MakeDMSE_Ammo_37x250mmFlak_AP.label>
   <!-- EN: Craft 50 37x250mmR flak cartridges (AP). -->
-  <MakeDMSE_Ammo_37x250mmFlak_AP.description>制作 50 发 37x250mmR 高射炮弹（穿甲弹）。</MakeDMSE_Ammo_37x250mmFlak_AP.description>
+  <MakeDMSE_Ammo_37x250mmFlak_AP.description>制作 50 发 37x250mmR 高射炮炮弹（穿甲弹）。</MakeDMSE_Ammo_37x250mmFlak_AP.description>
   <!-- EN: Making 37x250mmR flak cartridges (AP). -->
-  <MakeDMSE_Ammo_37x250mmFlak_AP.jobString>制作 37x250mmR 高射炮弹（穿甲弹）。</MakeDMSE_Ammo_37x250mmFlak_AP.jobString>
+  <MakeDMSE_Ammo_37x250mmFlak_AP.jobString>制作 37x250mmR 高射炮炮弹（穿甲弹）。</MakeDMSE_Ammo_37x250mmFlak_AP.jobString>
 
   <!-- EN: make 37x250mmR flak cartridge (AP-I) x50 -->
-  <MakeDMSE_Ammo_37x250mmFlak_Incendiary.label>制作 37x250mmR 高射炮弹（穿甲燃烧弹）x50</MakeDMSE_Ammo_37x250mmFlak_Incendiary.label>
+  <MakeDMSE_Ammo_37x250mmFlak_Incendiary.label>制作 37x250mmR 高射炮炮弹（穿甲燃烧弹）x50</MakeDMSE_Ammo_37x250mmFlak_Incendiary.label>
   <!-- EN: Craft 50 37x250mmR flak cartridges (AP-I). -->
-  <MakeDMSE_Ammo_37x250mmFlak_Incendiary.description>制作 50 发 37x250mmR 高射炮弹（穿甲燃烧弹）。</MakeDMSE_Ammo_37x250mmFlak_Incendiary.description>
+  <MakeDMSE_Ammo_37x250mmFlak_Incendiary.description>制作 50 发 37x250mmR 高射炮炮弹（穿甲燃烧弹）。</MakeDMSE_Ammo_37x250mmFlak_Incendiary.description>
   <!-- EN: Making 37x250mmR flak cartridges (AP-I). -->
-  <MakeDMSE_Ammo_37x250mmFlak_Incendiary.jobString>制作 37x250mmR 高射炮弹（穿甲燃烧弹）。</MakeDMSE_Ammo_37x250mmFlak_Incendiary.jobString>
+  <MakeDMSE_Ammo_37x250mmFlak_Incendiary.jobString>制作 37x250mmR 高射炮炮弹（穿甲燃烧弹）。</MakeDMSE_Ammo_37x250mmFlak_Incendiary.jobString>
 
   <!-- EN: make 37x250mmR flak cartridge (AP-HE) x50 -->
-  <MakeDMSE_Ammo_37x250mmFlak_HE.label>制作 37x250mmR 高射炮弹（穿甲高爆弹）x50</MakeDMSE_Ammo_37x250mmFlak_HE.label>
+  <MakeDMSE_Ammo_37x250mmFlak_HE.label>制作 37x250mmR 高射炮炮弹（穿甲高爆弹）x50</MakeDMSE_Ammo_37x250mmFlak_HE.label>
   <!-- EN: Craft 50 37x250mmR flak cartridges (AP-HE). -->
-  <MakeDMSE_Ammo_37x250mmFlak_HE.description>制作 50 发 37x250mmR 高射炮弹（穿甲高爆弹）。</MakeDMSE_Ammo_37x250mmFlak_HE.description>
+  <MakeDMSE_Ammo_37x250mmFlak_HE.description>制作 50 发 37x250mmR 高射炮炮弹（穿甲高爆弹）。</MakeDMSE_Ammo_37x250mmFlak_HE.description>
   <!-- EN: Making 37x250mmR flak cartridges (AP-HE). -->
-  <MakeDMSE_Ammo_37x250mmFlak_HE.jobString>制作 37x250mmR 高射炮弹（穿甲高爆弹）。</MakeDMSE_Ammo_37x250mmFlak_HE.jobString>
+  <MakeDMSE_Ammo_37x250mmFlak_HE.jobString>制作 37x250mmR 高射炮炮弹（穿甲高爆弹）。</MakeDMSE_Ammo_37x250mmFlak_HE.jobString>
 
 </LanguageData>

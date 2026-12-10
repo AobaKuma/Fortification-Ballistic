@@ -1,9 +1,9 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- Nuclear Dawn 相容补丁：启用 Nuclear Dawn 时加载（见 LoadFolders.xml）。 -->
+  <!-- Nuclear Dawn 兼容补丁：启用 Nuclear Dawn 时加载（见 LoadFolders.xml）。 -->
   <FB_LegacyBallistic_Warhead_NuclearDawn.label>核弹头</FB_LegacyBallistic_Warhead_NuclearDawn.label>
   <FB_LegacyBallistic_Warhead_NuclearDawn.designWord>核弹</FB_LegacyBallistic_Warhead_NuclearDawn.designWord>
-  <FB_LegacyBallistic_Warhead_NuclearDawn.description>把一颗核弹头装进老式弹道火箭的弹头舱，取代原本的炸药。威力与炮弹版完全相同：火球抹平落点，接着是电磁脉冲、燃料助燃的火海，以及让大范围内所有人眩晕的强光。\n\n引爆后，目标地图可能陷入电磁脉冲、核落尘、核冬天或电磁风暴。\n\n每枚导弹消耗一颗核弹头。</FB_LegacyBallistic_Warhead_NuclearDawn.description>
+  <FB_LegacyBallistic_Warhead_NuclearDawn.description>标准战术核弹。\n\n引爆后，目标地图可能陷入电磁脉冲、核沉降、核冬天或电磁风暴。</FB_LegacyBallistic_Warhead_NuclearDawn.description>
 
 </LanguageData>

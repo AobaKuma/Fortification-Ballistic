@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<!-- Fortification - Ballistic 獨立運行內容：只依賴 Core 與 FFF，DMSE 未啟用時載入（見 LoadFolders.xml）；defName 與 DMSE 相同，DMSE 啟用時改由 DMSE 提供。 Standalone content: depends only on Core and FFF; loaded when DMSE is not active. -->
+<!-- Fortification - Ballistic 独立运行内容：只依赖 Core 与 FFF，DMSE 未启用时加载（见 LoadFolders.xml）；defName 与 DMSE 相同，DMSE 启用时改由 DMSE 提供。 Standalone content: depends only on Core and FFF; loaded when DMSE is not active. -->
 <LanguageData>
 
   <DMSE_RadarBasis.label>早期预警与人工火控</DMSE_RadarBasis.label>
-  <DMSE_RadarBasis.description>解锁被动声学预警雷达、需操作员的单通道早期火控雷达、早期旋转发射架与老式防空炮。主动搜索雷达与现代防空网另需研究。</DMSE_RadarBasis.description>
+  <DMSE_RadarBasis.description>利用最先抵达的声音，为来袭的攻击与空降提前预警。解锁被动声学预警雷达、早期火控雷达、旋转发射架与防空炮。这项技术经常被殖民舰队半卖半送地推销给殖民星球上的本土势力，让当权者们不得不关注起平民的基础教育以及温饱的重要性。\n\n因为一群看不懂说明书的文盲显然是无法操作这些技术装备的。</DMSE_RadarBasis.description>
 
 </LanguageData>

@@ -1,10 +1,10 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<!-- Fortification - Ballistic 獨立運行內容：只依賴 Core 與 FFF，DMSE 未啟用時載入（見 LoadFolders.xml）；defName 與 DMSE 相同，DMSE 啟用時改由 DMSE 提供。 Standalone content: depends only on Core and FFF; loaded when DMSE is not active. -->
+<!-- Fortification - Ballistic 独立运行内容：只依赖 Core 与 FFF，DMSE 未启用时加载（见 LoadFolders.xml）；defName 与 DMSE 相同，DMSE 启用时改由 DMSE 提供。 Standalone content: depends only on Core and FFF; loaded when DMSE is not active. -->
 <LanguageData>
 
   <DMSE_AcousticEarlyWarningRadar.label>被动声学雷达</DMSE_AcousticEarlyWarningRadar.label>
-  <DMSE_AcousticEarlyWarningRadar.description>一座用来收集远方发动机声音的混凝土声学反射镜。不需要电力、也不发出任何信号，反辐射导弹找不到它。预警来得早但很模糊，也很难听见高速或隐身目标。\n\n只能侦测来袭目标，无法制导拦截弹。</DMSE_AcousticEarlyWarningRadar.description>
+  <DMSE_AcousticEarlyWarningRadar.description>一座用来收集远方发动机声音的混凝土声学反射镜。不需要电力，也不会产生任何电磁特征。预警来得早但很模糊，也很难听见高速或隐身目标。\n\n只能探测来袭目标，无法制导拦截弹。</DMSE_AcousticEarlyWarningRadar.description>
   <DMSE_EarlyFireControlRadar.label>老式火控雷达</DMSE_EarlyFireControlRadar.label>
-  <DMSE_EarlyFireControlRadar.description>一座以手轮与光学瞄准具人工瞄准的早期火控雷达。一次只能制导一枚拦截弹，锁定慢、精度也不高。\n\n需要操作员。</DMSE_EarlyFireControlRadar.description>
+  <DMSE_EarlyFireControlRadar.description>人类已知最早用于目标制导的火控雷达系统。一次只能制导一枚拦截弹，锁定慢，精度也不高。\n\n需要操作员。</DMSE_EarlyFireControlRadar.description>
 
 </LanguageData>

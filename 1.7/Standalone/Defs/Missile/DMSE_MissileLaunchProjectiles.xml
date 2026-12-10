@@ -84,7 +84,7 @@
   <!-- DMSE_MissileBody_LegacyInterceptor: DMSE_SkyFaller_Interceptor flight, hot launch 1.0 -->
   <ThingDef ParentName="DMSE_MissileLaunchProjectileBase">
     <defName>DMSE_Launch_LegacyInterceptor</defName>
-    <label>legacy interceptor (launching)</label>
+    <label>legacy interceptor loitering munition (launching)</label>
     <graphicData>
       <texPath>Things/Missile/Rheintochter/skyFaller</texPath>
       <graphicClass>Graphic_Single</graphicClass>

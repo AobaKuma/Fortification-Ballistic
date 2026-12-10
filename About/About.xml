@@ -8,7 +8,7 @@
 		<li>1.7</li>
 	</supportedVersions>
 	<packageId>Aoba.Fortification.Ballistic</packageId>
-	<modVersion IgnoreIfNoMatchingField="true">0.1</modVersion>
+	<modVersion IgnoreIfNoMatchingField="true">1.0</modVersion>
 	<modDependencies>
 		<li>
 			<packageId>AOBA.Framework</packageId>
@@ -19,5 +19,5 @@
 	<loadAfter>
 		<li>AOBA.Framework</li>
 	</loadAfter>
-	<description>Introducing early-era beyond-visual-range warfare in rimworld, welcome to the dawn of missile age, and you are not alone.</description>
+	<description>Introducing early-era beyond-visual-range warfare in rimworld. welcome to the dawn of missile age and you are not alone.</description>
 </ModMetaData>
