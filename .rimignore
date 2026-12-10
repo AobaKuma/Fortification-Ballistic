@@ -1,0 +1,39 @@
+# 創意工坊上傳排除清單（FFF .rimignore，語法同 .gitignore，最後命中者勝出）
+# Workshop upload exclusions (FFF .rimignore, .gitignore syntax, last match wins)
+
+# 開發文件與設計稿 / Dev docs and design files
+/Docs/
+*.drawio
+*.kra
+*.~kra
+*.psd
+*.dds
+
+# 工具與編輯器 / Tools and editors
+/.claude/
+/.idea/
+*.lnk
+*.bat
+*.ps1
+*.sh
+.editorconfig
+
+# 暫存與備份 / Temp and backups
+*~
+*.bak
+*.orig
+*.rej
+*.tmp
+*.log
+
+# 壓縮檔 / Archives
+*.zip
+*.7z
+*.rar
+
+# 1.7 上傳時原版會為每個載入資料夾烘焙 Assets.zip，必須隨模組上傳；
+# 其附屬檔 Assets.zip.* 只供本機增量烘焙使用。
+# On 1.7 upload the game bakes an Assets.zip into each load folder, which must ship;
+# its Assets.zip.* sidecars are only for local incremental baking.
+!Assets.zip
+Assets.zip.*
