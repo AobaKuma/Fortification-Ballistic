@@ -69,12 +69,13 @@
         <igniteChance>0.8</igniteChance>
         <stunTicks>60</stunTicks>
         <affectsBuildings>false</affectsBuildings>
-        <effecter>FFF_LaunchDust_Recoilless</effecter>
       </li>
       <!-- 架上彈體渲染：桁架（overlay）永遠畫在底座之上；已裝配完成時，直立彈體疊在桁架中央 -->
       <li Class="Fortified.CompProperties_MissileBodyRenderer">
         <drawSize>(8,8)</drawSize>
         <drawOffset>(0, 0, 4.0)</drawOffset>
+        <launchFromRenderedBody>true</launchFromRenderedBody>
+        <postLaunchHideTicks>240</postLaunchHideTicks>
         <overlay>
           <texPath>Things/Building/BallisticRack/building_top</texPath>
           <graphicClass>Graphic_Single</graphicClass>

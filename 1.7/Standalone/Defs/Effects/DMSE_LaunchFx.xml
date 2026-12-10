@@ -19,20 +19,27 @@
     <groundGlow>12</groundGlow>
   </Fortified.LaunchFxProfileDef>
 
-  <!-- 液體彈道（V2）：淡藍白焰、煙少而淺、地面雲大。 -->
+  <!-- 液體彈道（V2）：淡藍白焰、煙柱連續但淺、地面雲貼地往外鋪開（不蓋住整座塔）。 -->
   <Fortified.LaunchFxProfileDef>
     <defName>DMSE_LaunchFx_LiquidBallistic</defName>
     <coreLength>5.44</coreLength>
     <plumeWidth>1.54</plumeWidth>
+    <clipPlumeAtGround>true</clipPlumeAtGround>
+    <rampTicks>14</rampTicks>
     <coreColor>(0.95, 0.97, 1, 1)</coreColor>
     <flameColor>(0.8, 0.85, 1, 1)</flameColor>
     <exhaustSpeed>0.35</exhaustSpeed>
-    <smokeSize>1.2</smokeSize>
-    <smokeGrowth>2.5</smokeGrowth>
+    <smokeSize>1.8</smokeSize>
+    <smokeGrowth>2.8</smokeGrowth>
+    <spacingFactor>0.15</spacingFactor>
     <smokeShade>0.2</smokeShade>
-    <smokeColor>(1, 1, 1, 0.28)</smokeColor>
-    <groundCloudCount>20</groundCloudCount>
-    <groundCloudColor>(1, 1, 1, 0.5)</groundCloudColor>
+    <smokeColor>(1, 1, 1, 0.36)</smokeColor>
+    <groundCloudCount>22</groundCloudCount>
+    <groundCloudSpeed>0.38</groundCloudSpeed>
+    <groundCloudSize>1.6~3</groundCloudSize>
+    <groundCloudColor>(0.93, 0.9, 0.86, 0.34)</groundCloudColor>
+    <groundCloudLifeTicks>300</groundCloudLifeTicks>
+    <ignitionShake>0.3</ignitionShake>
     <groundGlow>14</groundGlow>
   </Fortified.LaunchFxProfileDef>
 
